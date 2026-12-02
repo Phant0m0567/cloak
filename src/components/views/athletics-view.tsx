@@ -161,10 +161,10 @@ export default function AthleticsView({ navigate }: { navigate: (to: string) => 
           </p>
         </section>
 
-        {/* ---------- Sample Schedule ---------- */}
+        {/* ---------- Upcoming Contests ---------- */}
         <section id="schedule" className="mt-12 scroll-mt-24" aria-label="Upcoming contests">
           <SectionHeading
-            kicker="Sample Schedule"
+            kicker="Winter 2026-27"
             title="Upcoming Contests (Dec 4-18)"
             action={
               <Button variant="outline" onClick={() => navigate("#/parents")}>
@@ -194,7 +194,7 @@ export default function AthleticsView({ navigate }: { navigate: (to: string) => 
                 </TableRow>
               </TableHeader>
               <TableBody>
-                {ATHLETICS.scheduleSample.map((g) => (
+                {ATHLETICS.scheduleUpcoming.map((g) => (
                   <TableRow key={`${g.date}-${g.sport}`}>
                     <TableCell className="px-4 py-2.5 font-semibold text-primary">
                       {g.date}

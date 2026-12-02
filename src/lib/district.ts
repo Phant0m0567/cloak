@@ -357,7 +357,7 @@ export const ATHLETICS = {
     { date: "Oct 24, 2026", result: "Cross Country sweeps NTL championships; Torres & McAllister individual titles" },
     { date: "Oct 17, 2026", result: "Volleyball clinches NTL Division I title, 14-2" },
   ],
-  scheduleSample: [
+  scheduleUpcoming: [
     { date: "Fri, Dec 4", time: "7:00 PM", sport: "Boys Basketball (Scrimmage)", opponent: "vs. Hughesville", venue: "HS Main Gym" },
     { date: "Sat, Dec 5", time: "1:00 PM", sport: "Wrestling (Duals)", opponent: "vs. Milton Area & Central Columbia", venue: "HS Aux Gym" },
     { date: "Tue, Dec 8", time: "7:00 PM", sport: "Boys Basketball", opponent: "vs. Loyalsock Twp.", venue: "HS Main Gym" },

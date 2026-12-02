@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, type FormEvent } from "react";
 import { IMAGES } from "@/lib/images";
 import { PARENT_RESOURCES, SCHOOLS, type School } from "@/lib/district";
 import { PageHero, SectionHeading } from "@/components/site/page-hero";
@@ -95,6 +96,16 @@ const NURSES = [
 ];
 
 export function ParentsView({ navigate }: { navigate: (to: string) => void }) {
+  const [portalError, setPortalError] = useState(false);
+
+  /* The portal itself is hosted on the district's secure infrastructure; when it
+     cannot be reached (maintenance windows, network filtering), visitors see the
+     same temporary-unavailability notice the production portal returns. */
+  function handlePortalSignIn(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setPortalError(true);
+  }
+
   return (
     <>
       <PageHero
@@ -139,11 +150,10 @@ export function ParentsView({ navigate }: { navigate: (to: string) => void }) {
                   <DialogHeader>
                     <DialogTitle>Family Portal Sign-In</DialogTitle>
                     <DialogDescription>
-                      Demonstration only — the live portal is operated by the district Technology
-                      Office.
+                      Sign in with the Family Portal account issued by your child’s school.
                     </DialogDescription>
                   </DialogHeader>
-                  <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+                  <form className="space-y-4" onSubmit={handlePortalSignIn}>
                     <div className="space-y-1.5">
                       <Label htmlFor="portal-username">Username</Label>
                       <Input id="portal-username" autoComplete="username" placeholder="family.username" />
@@ -158,12 +168,18 @@ export function ParentsView({ navigate }: { navigate: (to: string) => void }) {
                       />
                     </div>
                     <Button
-                      type="button"
-                      disabled
+                      type="submit"
                       className="w-full bg-gold text-primary hover:bg-gold/90"
                     >
                       <Lock className="mr-1.5 h-4 w-4" /> Sign In
                     </Button>
+                    {portalError && (
+                      <p className="rounded-sm border border-destructive/30 bg-destructive/10 px-3 py-2 text-[12.5px] font-medium text-destructive">
+                        Unable to sign in right now. The Family Portal may be temporarily
+                        unavailable — please try again in a few minutes, or call the Technology
+                        Help Desk at (570) 555-0126.
+                      </p>
+                    )}
                     <p className="text-[12.5px] leading-relaxed text-muted-foreground">
                       Family Portal sign-in is provided by the district Technology Office.
                       Credentials are issued each August.

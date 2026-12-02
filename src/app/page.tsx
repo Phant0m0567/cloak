@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 import { useHashRoute } from "@/hooks/use-hash-route";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
@@ -26,6 +26,7 @@ import EmploymentView from "@/components/views/employment-view";
 import SearchView from "@/components/views/search-view";
 import { PageHero } from "@/components/site/page-hero";
 import { IMAGES } from "@/lib/images";
+import { SCHOOLS } from "@/lib/district";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 
@@ -38,6 +39,44 @@ export default function Page() {
     const params = new URLSearchParams(qs ?? "");
     return { base: p, query: Object.fromEntries(params.entries()) };
   }, [path]);
+
+  /* Realistic per-page document titles, the way district sites title browser tabs. */
+  useEffect(() => {
+    const seg = base.replace(/\/$/, "") || "/";
+    if (seg === "/") {
+      document.title = "Cedar Grove Area School District | Home of the Eagles";
+      return;
+    }
+    if (seg.startsWith("/schools/")) {
+      const slug = seg.slice("/schools/".length).replace(/\/$/, "");
+      const school = SCHOOLS.find((s) => s.slug === slug);
+      document.title = `${school ? school.name : "Our Schools"} | Cedar Grove Area School District`;
+      return;
+    }
+    if (seg.startsWith("/news/")) {
+      document.title = "District News | Cedar Grove Area School District";
+      return;
+    }
+    const labels: Record<string, string> = {
+      "/about": "About Our District",
+      "/academics": "Academics",
+      "/enrollment": "Enrollment & Registration",
+      "/schools": "Our Schools",
+      "/news": "District News",
+      "/calendar": "District Calendar",
+      "/athletics": "Athletics",
+      "/board": "Board of Education",
+      "/staff": "Staff Directory",
+      "/parents": "Parents & Families",
+      "/community": "Community",
+      "/contact": "Contact Us",
+      "/nutrition": "Food & Nutrition Services",
+      "/transportation": "Transportation",
+      "/employment": "Employment",
+      "/search": "Search",
+    };
+    document.title = `${labels[seg] ?? "Page Not Found"} | Cedar Grove Area School District`;
+  }, [base]);
 
   const renderView = () => {
     // School detail pages: #/schools/<slug>
