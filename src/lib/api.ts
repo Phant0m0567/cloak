@@ -47,10 +47,9 @@ export type Announcement = {
 
 /* ---------------- Fetchers ---------------- */
 
-/* The site is fullstack where /api/* exists (Next.js dev/SSR hosting), and
-   falls back to static JSON snapshots in /public/data on hosts without a
-   server runtime (e.g. Cloudflare Pages static deploys). Snapshots are
-   generated from the database with `bun run data:snapshot`. */
+/* The site deploys as a fully static export (Cloudflare Pages), so all data
+   is read from JSON snapshots in /public/data, generated from the database
+   with `bun run data:snapshot`. */
 
 async function getJSON<T>(url: string): Promise<T> {
   const res = await fetch(url);
@@ -61,79 +60,48 @@ async function getJSON<T>(url: string): Promise<T> {
 type QueryParams = { q?: string; featured?: boolean; category?: string; building?: string; department?: string; limit?: number };
 
 async function fetchNews(opts: QueryParams = {}): Promise<{ articles: NewsArticle[] }> {
-  const params = new URLSearchParams();
-  if (opts.featured) params.set("featured", "1");
-  if (opts.category && opts.category !== "All") params.set("category", opts.category);
-  if (opts.limit) params.set("limit", String(opts.limit));
-  try {
-    return await getJSON(`/api/news${params.toString() ? `?${params}` : ""}`);
-  } catch {
-    const { articles } = await getJSON<{ articles: NewsArticle[] }>("/data/news.json");
-    let list = articles;
-    if (opts.featured) list = list.filter((a) => a.featured);
-    if (opts.category && opts.category !== "All") list = list.filter((a) => a.category === opts.category);
-    list = [...list].sort((a, b) => b.date.localeCompare(a.date));
-    if (opts.limit) list = list.slice(0, opts.limit);
-    return { articles: list };
-  }
+  const { articles } = await getJSON<{ articles: NewsArticle[] }>("/data/news.json");
+  let list = articles;
+  if (opts.featured) list = list.filter((a) => a.featured);
+  if (opts.category && opts.category !== "All") list = list.filter((a) => a.category === opts.category);
+  list = [...list].sort((a, b) => b.date.localeCompare(a.date));
+  if (opts.limit) list = list.slice(0, opts.limit);
+  return { articles: list };
 }
 
 async function fetchEvents(opts: QueryParams = {}): Promise<{ events: EventItem[] }> {
-  const params = new URLSearchParams();
-  if (opts.category && opts.category !== "All") params.set("category", opts.category);
-  if (opts.limit) params.set("limit", String(opts.limit));
-  try {
-    return await getJSON(`/api/events${params.toString() ? `?${params}` : ""}`);
-  } catch {
-    const { events } = await getJSON<{ events: EventItem[] }>("/data/events.json");
-    let list = events;
-    if (opts.category && opts.category !== "All") list = list.filter((e) => e.category === opts.category);
-    list = [...list].sort((a, b) => a.date.localeCompare(b.date));
-    if (opts.limit) list = list.slice(0, opts.limit);
-    return { events: list };
-  }
+  const { events } = await getJSON<{ events: EventItem[] }>("/data/events.json");
+  let list = events;
+  if (opts.category && opts.category !== "All") list = list.filter((e) => e.category === opts.category);
+  list = [...list].sort((a, b) => a.date.localeCompare(b.date));
+  if (opts.limit) list = list.slice(0, opts.limit);
+  return { events: list };
 }
 
 async function fetchStaff(opts: QueryParams = {}): Promise<{ staff: StaffMember[] }> {
-  const params = new URLSearchParams();
-  if (opts.q) params.set("q", opts.q);
-  if (opts.building && opts.building !== "All") params.set("building", opts.building);
-  if (opts.department && opts.department !== "All") params.set("department", opts.department);
-  try {
-    return await getJSON(`/api/staff${params.toString() ? `?${params}` : ""}`);
-  } catch {
-    const { staff } = await getJSON<{ staff: StaffMember[] }>("/data/staff.json");
-    let list = staff;
-    if (opts.building && opts.building !== "All") list = list.filter((m) => m.building === opts.building);
-    if (opts.department && opts.department !== "All") list = list.filter((m) => m.department === opts.department);
-    if (opts.q) {
-      const needle = opts.q.toLowerCase();
-      list = list.filter((m) =>
-        [m.name, m.title, m.department, m.building].some((f) => f.toLowerCase().includes(needle)),
-      );
-    }
-    list = [...list].sort((a, b) => a.building.localeCompare(b.building) || a.name.localeCompare(b.name));
-    return { staff: list };
+  const { staff } = await getJSON<{ staff: StaffMember[] }>("/data/staff.json");
+  let list = staff;
+  if (opts.building && opts.building !== "All") list = list.filter((m) => m.building === opts.building);
+  if (opts.department && opts.department !== "All") list = list.filter((m) => m.department === opts.department);
+  if (opts.q) {
+    const needle = opts.q.toLowerCase();
+    list = list.filter((m) =>
+      [m.name, m.title, m.department, m.building].some((f) => f.toLowerCase().includes(needle)),
+    );
   }
+  list = [...list].sort((a, b) => a.building.localeCompare(b.building) || a.name.localeCompare(b.name));
+  return { staff: list };
 }
 
 async function fetchArticle(slug: string): Promise<{ article: NewsArticle }> {
-  try {
-    return await getJSON(`/api/news/${slug}`);
-  } catch {
-    const { articles } = await getJSON<{ articles: NewsArticle[] }>("/data/news.json");
-    const article = articles.find((a) => a.slug === slug);
-    if (!article) throw new Error(`Article not found: ${slug}`);
-    return { article };
-  }
+  const { articles } = await getJSON<{ articles: NewsArticle[] }>("/data/news.json");
+  const article = articles.find((a) => a.slug === slug);
+  if (!article) throw new Error(`Article not found: ${slug}`);
+  return { article };
 }
 
 async function fetchAnnouncements(): Promise<{ announcements: Announcement[] }> {
-  try {
-    return await getJSON("/api/announcements");
-  } catch {
-    return getJSON("/data/announcements.json");
-  }
+  return getJSON("/data/announcements.json");
 }
 
 export function useAnnouncements() {

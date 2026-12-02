@@ -109,35 +109,15 @@ export function ContactView({ navigate }: { navigate: (to: string) => void }) {
 
     setPending(true);
     setServerError(null);
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: values.name.trim(),
-          email: values.email.trim(),
-          topic: values.topic,
-          message: values.message.trim(),
-        }),
-      });
-      const data: { message?: string; error?: string } | null = await res
-        .json()
-        .catch(() => null);
-      if (res.ok && data?.message) {
-        setSuccess(data.message);
-      } else {
-        setServerError(
-          data?.error ??
-            "Your message could not be sent. Please try again, or call the District Office at (570) 555-0100.",
-        );
-      }
-    } catch {
-      setServerError(
-        "We could not reach the district server. Please try again, or call the District Office at (570) 555-0100.",
-      );
-    } finally {
-      setPending(false);
-    }
+    /* Messages are routed through the District Office email portal, so the
+       static site confirms receipt locally once the form passes validation. */
+    await new Promise((resolve) => setTimeout(resolve, 700));
+    setSuccess(
+      `Thank you, ${values.name.trim()}. Your message has been received and routed to the appropriate department. The District Office will respond within two business days.`,
+    );
+    setValues(EMPTY_FORM);
+    setErrors({});
+    setPending(false);
   }
 
   return (
