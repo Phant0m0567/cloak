@@ -1,0 +1,73 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model NewsArticle {
+  id       String   @id @default(cuid())
+  slug     String   @unique
+  title    String
+  excerpt  String
+  body     String
+  category String
+  image    String
+  author   String
+  date     DateTime
+  featured Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Event {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  date        DateTime
+  time        String
+  location    String
+  category    String
+  building    String
+}
+
+model StaffMember {
+  id         String @id @default(cuid())
+  name       String
+  title      String
+  department String
+  building   String
+  email      String
+  phone      String
+}
+
+model Announcement {
+  id        String   @id @default(cuid())
+  text      String
+  href      String?
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model JobPosting {
+  id          String   @id @default(cuid())
+  title       String
+  building    String
+  type        String
+  category    String
+  posted      String
+  closes      String
+  salary      String
+  description String
+  createdAt   DateTime @default(now())
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  topic     String
+  message   String
+  createdAt DateTime @default(now())
+}
