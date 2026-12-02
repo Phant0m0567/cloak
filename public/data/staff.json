@@ -1,0 +1,724 @@
+{
+ "staff": [
+  {
+   "id": "cmx477zpn002dqbp2457utx1v",
+   "name": "Alicia Grant",
+   "title": "Guidance Counselor (O-Z)",
+   "department": "Counseling",
+   "building": "Cedar Grove Area High School",
+   "email": "agrant@cgasd.org",
+   "phone": "(570) 555-0148"
+  },
+  {
+   "id": "cmx477zrv0042qbp2wtvcvbhk",
+   "name": "Amber Fitzpatrick",
+   "title": "Head Varsity Cheer Coach / Paraeducator",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "afitzpatrick@cgasd.org",
+   "phone": "(570) 555-0212"
+  },
+  {
+   "id": "cmx477zqg0034qbp2jkxn4630",
+   "name": "Amy Rothrock",
+   "title": "Athletic Trainer",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "arothrock@cgasd.org",
+   "phone": "(570) 555-0177"
+  },
+  {
+   "id": "cmx477zq2002qqbp27umbum6s",
+   "name": "Angela Petrelli",
+   "title": "District Music Coordinator",
+   "department": "Arts",
+   "building": "Cedar Grove Area High School",
+   "email": "apetrelli@cgasd.org",
+   "phone": "(570) 555-0161"
+  },
+  {
+   "id": "cmx477zrw0043qbp23bdb12x6",
+   "name": "Bill Reino",
+   "title": "Head Wrestling Coach / PE Teacher",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "breino@cgasd.org",
+   "phone": "(570) 555-0213"
+  },
+  {
+   "id": "cmx477zqf0031qbp2gioumg36",
+   "name": "Bruce Tolliver",
+   "title": "Agricultural Science Teacher / FFA Advisor",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "btolliver@cgasd.org",
+   "phone": "(570) 555-0174"
+  },
+  {
+   "id": "cmx477zry0046qbp2uja599sj",
+   "name": "Danielle Warren",
+   "title": "Swimming & Diving Head Coach",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "dwarren@cgasd.org",
+   "phone": "(570) 555-0216"
+  },
+  {
+   "id": "cmx477zr0003xqbp270qs823v",
+   "name": "Darlene Bittenbender",
+   "title": "Food Service Worker",
+   "department": "Food Service",
+   "building": "Cedar Grove Area High School",
+   "email": "dbittenbender@cgasd.org",
+   "phone": "(570) 555-0207"
+  },
+  {
+   "id": "cmx477zpi002aqbp2jlq428vk",
+   "name": "David Krol",
+   "title": "Assistant Principal / Athletic Director",
+   "department": "Administration",
+   "building": "Cedar Grove Area High School",
+   "email": "dkrol@cgasd.org",
+   "phone": "(570) 555-0144"
+  },
+  {
+   "id": "cmx477zqe0030qbp28w9azfjj",
+   "name": "Dr. Priscilla Vaughn",
+   "title": "Science Teacher / Department Chair",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "pvaughn@cgasd.org",
+   "phone": "(570) 555-0173"
+  },
+  {
+   "id": "cmx477zqd002yqbp2v5vy1tuw",
+   "name": "Eleanor Prusak",
+   "title": "English Teacher / Department Chair",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "eprusak@cgasd.org",
+   "phone": "(570) 555-0171"
+  },
+  {
+   "id": "cmx477zrx0045qbp2rzb8jbsk",
+   "name": "Eric Lellock",
+   "title": "Head Boys Basketball Coach",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "elellock@cgasd.org",
+   "phone": "(570) 555-0215"
+  },
+  {
+   "id": "cmx477zqi0037qbp2u4ckehjq",
+   "name": "Frank Wesner",
+   "title": "Head Custodian",
+   "department": "Operations",
+   "building": "Cedar Grove Area High School",
+   "email": "fwesner@cgasd.org",
+   "phone": "(570) 555-0180"
+  },
+  {
+   "id": "cmx477zp90028qbp247gy9czs",
+   "name": "Gregory Marsh",
+   "title": "Principal",
+   "department": "Administration",
+   "building": "Cedar Grove Area High School",
+   "email": "gmarsh@cgasd.org",
+   "phone": "(570) 555-0142"
+  },
+  {
+   "id": "cmx477zqe002zqbp2zmo3v3xf",
+   "name": "Hassan Njie",
+   "title": "Mathematics Teacher",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "hnjie@cgasd.org",
+   "phone": "(570) 555-0172"
+  },
+  {
+   "id": "cmx477zqd002xqbp2dik00zl1",
+   "name": "James Lindstrom",
+   "title": "Social Studies Teacher / NHS Advisor",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "jlindstrom@cgasd.org",
+   "phone": "(570) 555-0170"
+  },
+  {
+   "id": "cmx477zpn002cqbp28tttwaf7",
+   "name": "James Phan",
+   "title": "Guidance Counselor (H-N)",
+   "department": "Counseling",
+   "building": "Cedar Grove Area High School",
+   "email": "jphan@cgasd.org",
+   "phone": "(570) 555-0147"
+  },
+  {
+   "id": "cmx477zpv002pqbp2fqs50lme",
+   "name": "Jill Vandermolen",
+   "title": "Head Girls Soccer Coach",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "jvandermolen@cgasd.org",
+   "phone": "(570) 555-0160"
+  },
+  {
+   "id": "cmx477zpj002bqbp2r5livjqe",
+   "name": "Karen Ostry",
+   "title": "Guidance Counselor (A-G)",
+   "department": "Counseling",
+   "building": "Cedar Grove Area High School",
+   "email": "kostry@cgasd.org",
+   "phone": "(570) 555-0146"
+  },
+  {
+   "id": "cmx477zqf0032qbp275zj7ghj",
+   "name": "Katie McAndrews",
+   "title": "Art Teacher",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "kmcandrews@cgasd.org",
+   "phone": "(570) 555-0175"
+  },
+  {
+   "id": "cmx477zqh0035qbp2vrad6z2n",
+   "name": "Maureen Devlin",
+   "title": "Counseling Office Secretary",
+   "department": "Administrative Support",
+   "building": "Cedar Grove Area High School",
+   "email": "mdevlin@cgasd.org",
+   "phone": "(570) 555-0178"
+  },
+  {
+   "id": "cmx477zq3002rqbp2axmh160t",
+   "name": "Molly Scanlan",
+   "title": "Theater Director / English Teacher",
+   "department": "Arts",
+   "building": "Cedar Grove Area High School",
+   "email": "mscanlan@cgasd.org",
+   "phone": "(570) 555-0162"
+  },
+  {
+   "id": "cmx477zpo002eqbp2db92geyi",
+   "name": "Noreen Beckley",
+   "title": "School Nurse",
+   "department": "Health Services",
+   "building": "Cedar Grove Area High School",
+   "email": "nbeckley@cgasd.org",
+   "phone": "(570) 555-0149"
+  },
+  {
+   "id": "cmx477zqh0036qbp2zycxze6u",
+   "name": "Patty Krimmel",
+   "title": "Attendance Secretary",
+   "department": "Administrative Support",
+   "building": "Cedar Grove Area High School",
+   "email": "pkrimmel@cgasd.org",
+   "phone": "(570) 555-0179"
+  },
+  {
+   "id": "cmx477zqg0033qbp2irs8mqhj",
+   "name": "Scott Yanek",
+   "title": "Business & Computer Science Teacher",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Area High School",
+   "email": "syanek@cgasd.org",
+   "phone": "(570) 555-0176"
+  },
+  {
+   "id": "cmx477zrx0044qbp2nqzr38dx",
+   "name": "Sue Pruyne",
+   "title": "Head Girls Basketball Coach / Health Teacher",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "spruyne@cgasd.org",
+   "phone": "(570) 555-0214"
+  },
+  {
+   "id": "cmx477zp90029qbp2szudg35w",
+   "name": "Tanya Osei",
+   "title": "Assistant Principal",
+   "department": "Administration",
+   "building": "Cedar Grove Area High School",
+   "email": "tosei@cgasd.org",
+   "phone": "(570) 555-0143"
+  },
+  {
+   "id": "cmx477zpt002oqbp2dj357ryj",
+   "name": "Tom Kowalick",
+   "title": "Head Football Coach / PE Teacher",
+   "department": "Athletics",
+   "building": "Cedar Grove Area High School",
+   "email": "tkowalick@cgasd.org",
+   "phone": "(570) 555-0159"
+  },
+  {
+   "id": "cmx477zqj003aqbp2yiuf191u",
+   "name": "Colleen Bracey",
+   "title": "Sixth Grade Teacher / Team Leader",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Middle School",
+   "email": "cbracey@cgasd.org",
+   "phone": "(570) 555-0184"
+  },
+  {
+   "id": "cmx477zpo002fqbp29w1sgpit",
+   "name": "Dr. Samuel Okafor",
+   "title": "Principal",
+   "department": "Administration",
+   "building": "Cedar Grove Middle School",
+   "email": "sokafor@cgasd.org",
+   "phone": "(570) 555-0150"
+  },
+  {
+   "id": "cmx477zqk003bqbp2rcn6ndhx",
+   "name": "Ed Ramirez",
+   "title": "Physical Education Teacher",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Middle School",
+   "email": "eramirez@cgasd.org",
+   "phone": "(570) 555-0185"
+  },
+  {
+   "id": "cmx477zqk003cqbp2ww45l09g",
+   "name": "Kim Faux",
+   "title": "School Nurse",
+   "department": "Health Services",
+   "building": "Cedar Grove Middle School",
+   "email": "kfaux@cgasd.org",
+   "phone": "(570) 555-0186"
+  },
+  {
+   "id": "cmx477zpp002gqbp2og1jh1rg",
+   "name": "Meredith Foust",
+   "title": "Assistant Principal",
+   "department": "Administration",
+   "building": "Cedar Grove Middle School",
+   "email": "mfoust@cgasd.org",
+   "phone": "(570) 555-0151"
+  },
+  {
+   "id": "cmx477zqj0039qbp27j3xnmjs",
+   "name": "Nate Whitmoyer",
+   "title": "Band Director",
+   "department": "Arts",
+   "building": "Cedar Grove Middle School",
+   "email": "nwhitmoyer@cgasd.org",
+   "phone": "(570) 555-0183"
+  },
+  {
+   "id": "cmx477zqi0038qbp2jzqm9xad",
+   "name": "Rachel Zavada",
+   "title": "STEM Teacher / Robotics Coach",
+   "department": "Teaching Staff",
+   "building": "Cedar Grove Middle School",
+   "email": "rzavada@cgasd.org",
+   "phone": "(570) 555-0182"
+  },
+  {
+   "id": "cmx477zpp002hqbp2b2gck5sj",
+   "name": "Ryan Callahan",
+   "title": "School Counselor",
+   "department": "Counseling",
+   "building": "Cedar Grove Middle School",
+   "email": "rcallahan@cgasd.org",
+   "phone": "(570) 555-0152"
+  },
+  {
+   "id": "cmx477zql003dqbp241q0tzr9",
+   "name": "Tammy Beers",
+   "title": "Office Manager",
+   "department": "Administrative Support",
+   "building": "Cedar Grove Middle School",
+   "email": "tbeers@cgasd.org",
+   "phone": "(570) 555-0187"
+  },
+  {
+   "id": "cmx477zqz003wqbp2g3r5ugd1",
+   "name": "Tyler Ehrenfeld",
+   "title": "Custodian",
+   "department": "Operations",
+   "building": "Cedar Grove Middle School",
+   "email": "tehrenfeld@cgasd.org",
+   "phone": "(570) 555-0206"
+  },
+  {
+   "id": "cmx477zq5002sqbp22dq5gtxa",
+   "name": "Victor Okafor",
+   "title": "Library Media Specialist",
+   "department": "Library Services",
+   "building": "Cedar Grove Middle School",
+   "email": "vokafor@cgasd.org",
+   "phone": "(570) 555-0163"
+  },
+  {
+   "id": "cmx477zqx003tqbp2hcuz13yu",
+   "name": "Carla Juarez",
+   "title": "District Social Worker",
+   "department": "Student Services",
+   "building": "District Office",
+   "email": "cjuarez@cgasd.org",
+   "phone": "(570) 555-0203"
+  },
+  {
+   "id": "cmx477zps002nqbp2oubkgrkc",
+   "name": "Debbie Simmons",
+   "title": "Registrar",
+   "department": "Administrative Support",
+   "building": "District Office",
+   "email": "dsimmons@cgasd.org",
+   "phone": "(570) 555-0158"
+  },
+  {
+   "id": "cmx477zp1001zqbp233a69vkd",
+   "name": "Dr. Alan Whitfield",
+   "title": "Superintendent of Schools",
+   "department": "District Administration",
+   "building": "District Office",
+   "email": "awhitfield@cgasd.org",
+   "phone": "(570) 555-0101"
+  },
+  {
+   "id": "cmx477zp20020qbp2ffmn2izi",
+   "name": "Dr. Marlene Kowalski",
+   "title": "Assistant Superintendent",
+   "department": "District Administration",
+   "building": "District Office",
+   "email": "mkowalski@cgasd.org",
+   "phone": "(570) 555-0102"
+  },
+  {
+   "id": "cmx477zp80027qbp2l15hi9ih",
+   "name": "Ellen Vozza",
+   "title": "Board President",
+   "department": "School Board",
+   "building": "District Office",
+   "email": "evozza@cgasd.org",
+   "phone": "(570) 555-0109"
+  },
+  {
+   "id": "cmx477zqy003vqbp2abw10q98",
+   "name": "Gail Burkholder",
+   "title": "Administrative Assistant to the Superintendent",
+   "department": "Administrative Support",
+   "building": "District Office",
+   "email": "gburkholder@cgasd.org",
+   "phone": "(570) 555-0205"
+  },
+  {
+   "id": "cmx477zp60023qbp20csuee73",
+   "name": "Gina Ferraro",
+   "title": "Director of Curriculum & Instruction",
+   "department": "Curriculum & Instruction",
+   "building": "District Office",
+   "email": "gferraro@cgasd.org",
+   "phone": "(570) 555-0105"
+  },
+  {
+   "id": "cmx477zq9002tqbp29en8g88q",
+   "name": "Heather Yanchek",
+   "title": "School Psychologist",
+   "department": "Special Education",
+   "building": "District Office",
+   "email": "hyanchek@cgasd.org",
+   "phone": "(570) 555-0164"
+  },
+  {
+   "id": "cmx477zqu003rqbp2pyd23jts",
+   "name": "Ken Auman",
+   "title": "Network Administrator",
+   "department": "Technology",
+   "building": "District Office",
+   "email": "kauman@cgasd.org",
+   "phone": "(570) 555-0201"
+  },
+  {
+   "id": "cmx477zqt003pqbp2kvoldniq",
+   "name": "Lorinda Fritz",
+   "title": "Federal Programs Coordinator",
+   "department": "Curriculum & Instruction",
+   "building": "District Office",
+   "email": "lfritz@cgasd.org",
+   "phone": "(570) 555-0199"
+  },
+  {
+   "id": "cmx477zp70024qbp2k724vexq",
+   "name": "Marcus Bell",
+   "title": "Director of Special Education",
+   "department": "Special Education",
+   "building": "District Office",
+   "email": "mbell@cgasd.org",
+   "phone": "(570) 555-0106"
+  },
+  {
+   "id": "cmx477zqb002wqbp2j0rz9v5e",
+   "name": "Monica Delgado",
+   "title": "Payroll / Benefits Specialist",
+   "department": "Business Office",
+   "building": "District Office",
+   "email": "mdelgado@cgasd.org",
+   "phone": "(570) 555-0167"
+  },
+  {
+   "id": "cmx477zqt003qqbp2nk3pvso1",
+   "name": "Pam Stahler",
+   "title": "Accounts Payable / Purchasing",
+   "department": "Business Office",
+   "building": "District Office",
+   "email": "pstahler@cgasd.org",
+   "phone": "(570) 555-0200"
+  },
+  {
+   "id": "cmx477zp60022qbp2pfdx3rpb",
+   "name": "Priyanka Shah",
+   "title": "Director of Technology",
+   "department": "Technology",
+   "building": "District Office",
+   "email": "pshah@cgasd.org",
+   "phone": "(570) 555-0104"
+  },
+  {
+   "id": "cmx477zqw003sqbp2kmfjd3b3",
+   "name": "Ricky Boyd",
+   "title": "Technology Support Specialist",
+   "department": "Technology",
+   "building": "District Office",
+   "email": "rboyd@cgasd.org",
+   "phone": "(570) 555-0202"
+  },
+  {
+   "id": "cmx477zp40021qbp2aaluxkax",
+   "name": "Robert Hollis",
+   "title": "Business Manager / Board Secretary",
+   "department": "Business Office",
+   "building": "District Office",
+   "email": "rhollis@cgasd.org",
+   "phone": "(570) 555-0103"
+  },
+  {
+   "id": "cmx477zp70025qbp2begk91f2",
+   "name": "Sandra Ruiz",
+   "title": "Director of Food Service",
+   "department": "Food Service",
+   "building": "District Office",
+   "email": "sruiz@cgasd.org",
+   "phone": "(570) 555-0107"
+  },
+  {
+   "id": "cmx477zqs003oqbp2ns9j33c9",
+   "name": "Walt Bennett",
+   "title": "Assistant to the Superintendent for Human Resources",
+   "department": "District Administration",
+   "building": "District Office",
+   "email": "wbennett@cgasd.org",
+   "phone": "(570) 555-0198"
+  },
+  {
+   "id": "cmx477zqr003nqbp2konvtoiq",
+   "name": "Alexis Cromley",
+   "title": "English Learner Teacher",
+   "department": "Teaching Staff",
+   "building": "Fox Meadow Elementary",
+   "email": "acromley@cgasd.org",
+   "phone": "(570) 555-0197"
+  },
+  {
+   "id": "cmx477zpr002lqbp2anju554e",
+   "name": "Andrea Whitcomb",
+   "title": "Principal",
+   "department": "Administration",
+   "building": "Fox Meadow Elementary",
+   "email": "awhitcomb@cgasd.org",
+   "phone": "(570) 555-0156"
+  },
+  {
+   "id": "cmx477zqp003kqbp24e2teqvd",
+   "name": "Bev Melnik",
+   "title": "Math Interventionist",
+   "department": "Teaching Staff",
+   "building": "Fox Meadow Elementary",
+   "email": "bmelnik@cgasd.org",
+   "phone": "(570) 555-0194"
+  },
+  {
+   "id": "cmx477zqq003lqbp2u0e87ull",
+   "name": "Chris Antoniak",
+   "title": "Speech & Language Pathologist",
+   "department": "Special Education",
+   "building": "Fox Meadow Elementary",
+   "email": "cantoniak@cgasd.org",
+   "phone": "(570) 555-0195"
+  },
+  {
+   "id": "cmx477zqq003mqbp2g6zepg7b",
+   "name": "Judy Ott",
+   "title": "Cafeteria Manager",
+   "department": "Food Service",
+   "building": "Fox Meadow Elementary",
+   "email": "jott@cgasd.org",
+   "phone": "(570) 555-0196"
+  },
+  {
+   "id": "cmx477zps002mqbp28g9expn7",
+   "name": "Lois Hendricks",
+   "title": "Office Manager",
+   "department": "Administrative Support",
+   "building": "Fox Meadow Elementary",
+   "email": "lhendricks@cgasd.org",
+   "phone": "(570) 555-0157"
+  },
+  {
+   "id": "cmx477zru0040qbp2nwt6mcqg",
+   "name": "Maggie Garger",
+   "title": "Instructional Aide",
+   "department": "Special Education",
+   "building": "Fox Meadow Elementary",
+   "email": "mgarger@cgasd.org",
+   "phone": "(570) 555-0210"
+  },
+  {
+   "id": "cmx477zqa002uqbp2ilh1c0g6",
+   "name": "Renee DeWitt",
+   "title": "English Learner Program Teacher",
+   "department": "Curriculum & Instruction",
+   "building": "Fox Meadow Elementary",
+   "email": "rdewitt@cgasd.org",
+   "phone": "(570) 555-0165"
+  },
+  {
+   "id": "cmx477zqb002vqbp2mpi4nvc2",
+   "name": "Carl Nussbaum",
+   "title": "Buildings & Grounds Supervisor",
+   "department": "Operations",
+   "building": "Transportation Center",
+   "email": "cnussbaum@cgasd.org",
+   "phone": "(570) 555-0166"
+  },
+  {
+   "id": "cmx477zp80026qbp25g7ygal6",
+   "name": "Doug Ellsworth",
+   "title": "Transportation Coordinator",
+   "department": "Transportation",
+   "building": "Transportation Center",
+   "email": "dellsworth@cgasd.org",
+   "phone": "(570) 555-0108"
+  },
+  {
+   "id": "cmx477zrs003yqbp25ufgs192",
+   "name": "Keith Sparrow",
+   "title": "Bus Driver / Driver Trainer",
+   "department": "Transportation",
+   "building": "Transportation Center",
+   "email": "ksparrow@cgasd.org",
+   "phone": "(570) 555-0208"
+  },
+  {
+   "id": "cmx477zqx003uqbp2c139q03m",
+   "name": "Sherry VanNess",
+   "title": "Transportation Secretary",
+   "department": "Transportation",
+   "building": "Transportation Center",
+   "email": "svanness@cgasd.org",
+   "phone": "(570) 555-0204"
+  },
+  {
+   "id": "cmx477zrv0041qbp2vg867zxh",
+   "name": "Wayne Kintner",
+   "title": "Maintenance Technician",
+   "department": "Operations",
+   "building": "Transportation Center",
+   "email": "wkintner@cgasd.org",
+   "phone": "(570) 555-0211"
+  },
+  {
+   "id": "cmx477zpq002kqbp2kyeb35yh",
+   "name": "Beth Ann Torres",
+   "title": "School Counselor",
+   "department": "Counseling",
+   "building": "Willow Lane Elementary",
+   "email": "btorres@cgasd.org",
+   "phone": "(570) 555-0155"
+  },
+  {
+   "id": "cmx477zqo003hqbp2h76w0le9",
+   "name": "Bethany Klopp",
+   "title": "School Psychologist",
+   "department": "Special Education",
+   "building": "Willow Lane Elementary",
+   "email": "bklopp@cgasd.org",
+   "phone": "(570) 555-0191"
+  },
+  {
+   "id": "cmx477zpq002jqbp2705xa492",
+   "name": "Colin Murphy",
+   "title": "Assistant Principal",
+   "department": "Administration",
+   "building": "Willow Lane Elementary",
+   "email": "cmurphy@cgasd.org",
+   "phone": "(570) 555-0154"
+  },
+  {
+   "id": "cmx477zpq002iqbp213iwxe09",
+   "name": "Denise Caldwell",
+   "title": "Principal",
+   "department": "Administration",
+   "building": "Willow Lane Elementary",
+   "email": "dcaldwell@cgasd.org",
+   "phone": "(570) 555-0153"
+  },
+  {
+   "id": "cmx477zqn003gqbp2hhanfc17",
+   "name": "Josh Gingrich",
+   "title": "Fourth Grade Teacher",
+   "department": "Teaching Staff",
+   "building": "Willow Lane Elementary",
+   "email": "jgingrich@cgasd.org",
+   "phone": "(570) 555-0190"
+  },
+  {
+   "id": "cmx477zqn003fqbp2uourabp0",
+   "name": "Maria Elena Duarte",
+   "title": "Kindergarten Teacher",
+   "department": "Teaching Staff",
+   "building": "Willow Lane Elementary",
+   "email": "mduarte@cgasd.org",
+   "phone": "(570) 555-0189"
+  },
+  {
+   "id": "cmx477zqp003jqbp2eqny2itb",
+   "name": "Nikki Stager",
+   "title": "Office Manager",
+   "department": "Administrative Support",
+   "building": "Willow Lane Elementary",
+   "email": "nstager@cgasd.org",
+   "phone": "(570) 555-0193"
+  },
+  {
+   "id": "cmx477zqo003iqbp26qyjw0tb",
+   "name": "Roseanne Keefer",
+   "title": "School Nurse",
+   "department": "Health Services",
+   "building": "Willow Lane Elementary",
+   "email": "rkeefer@cgasd.org",
+   "phone": "(570) 555-0192"
+  },
+  {
+   "id": "cmx477zqm003eqbp2zxf8n23j",
+   "name": "Sarah Latchford",
+   "title": "Reading Specialist",
+   "department": "Teaching Staff",
+   "building": "Willow Lane Elementary",
+   "email": "slatchford@cgasd.org",
+   "phone": "(570) 555-0188"
+  },
+  {
+   "id": "cmx477zrt003zqbp2qk3jqild",
+   "name": "Valerie Kepner",
+   "title": "Instructional Aide",
+   "department": "Special Education",
+   "building": "Willow Lane Elementary",
+   "email": "vkepner@cgasd.org",
+   "phone": "(570) 555-0209"
+  }
+ ]
+}

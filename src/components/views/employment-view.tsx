@@ -96,10 +96,18 @@ const FallbackSubstitute: JobPosting = {
 };
 
 async function fetchJobs(): Promise<JobPosting[]> {
-  const res = await fetch("/api/jobs");
-  if (!res.ok) throw new Error(`Request failed: ${res.status}`);
-  const json = (await res.json()) as { jobs: JobPosting[] };
-  return json.jobs;
+  try {
+    const res = await fetch("/api/jobs");
+    if (!res.ok) throw new Error(`Request failed: ${res.status}`);
+    const json = (await res.json()) as { jobs: JobPosting[] };
+    return json.jobs;
+  } catch {
+    /* Static-host fallback: Cloudflare Pages deploys have no API runtime. */
+    const res = await fetch("/data/jobs.json");
+    if (!res.ok) throw new Error(`Request failed: ${res.status}`);
+    const json = (await res.json()) as { jobs: JobPosting[] };
+    return json.jobs;
+  }
 }
 
 /* Local heading that mirrors SectionHeading but supports an id on the

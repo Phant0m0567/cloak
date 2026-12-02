@@ -1,0 +1,464 @@
+{
+ "events": [
+  {
+   "id": "cmx477zn9000pqbp2j7nbpwbr",
+   "title": "School Board Reorganization Meeting",
+   "description": "Annual reorganization to elect board officers, followed by the regular December meeting. Public comment at 7:15 PM.",
+   "date": "2026-12-01T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477zno0017qbp2pwb37xns",
+   "title": "NHS Holiday Toy Drive Begins",
+   "description": "Donation boxes in all four main offices through December 18; benefiting the Cedar Grove Fire Company toy program.",
+   "date": "2026-12-01T00:00:00.000Z",
+   "time": "All Day",
+   "location": "All Schools",
+   "category": "Community",
+   "building": "Districtwide"
+  },
+  {
+   "id": "cmx477zna000qqbp2o99xiq7a",
+   "title": "HS Jazz Band Winter Coffee House",
+   "description": "An evening of standards and student arrangements. Free admission; refreshments provided by the Music Boosters.",
+   "date": "2026-12-04T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "High School Auditorium Lobby",
+   "category": "Arts",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zna000rqbp26egm9g4a",
+   "title": "Willow Lane Grades K-2 Holiday Choral Concert",
+   "description": "Our youngest singers share seasonal favorites. Doors open at 6:00 PM; seating is first come, first served.",
+   "date": "2026-12-08T00:00:00.000Z",
+   "time": "6:30 PM",
+   "location": "Willow Lane Gymnasium",
+   "category": "Arts",
+   "building": "Willow Lane Elementary"
+  },
+  {
+   "id": "cmx477znq0019qbp2q9whl8ie",
+   "title": "Wrestling Home Opener vs. Towanda",
+   "description": "Varsity and JV. Adult $5 / student $3; CGASD staff free with ID.",
+   "date": "2026-12-09T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "CGAHS Gymnasium",
+   "category": "Athletics",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477znb000sqbp2rx1c2opc",
+   "title": "Fox Meadow Winter Concert",
+   "description": "Grades 3-5 chorus, beginning strings, and the Fox Meadow Drum Circle perform.",
+   "date": "2026-12-10T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Fox Meadow Cafetorium",
+   "category": "Arts",
+   "building": "Fox Meadow Elementary"
+  },
+  {
+   "id": "cmx477znp0018qbp2f5r6zd1i",
+   "title": "SAT Administration (CGAHS Test Center)",
+   "description": "Pre-registered juniors and seniors. Doors close at 7:50 AM; bring admission ticket and photo ID.",
+   "date": "2026-12-12T00:00:00.000Z",
+   "time": "7:45 AM",
+   "location": "Cedar Grove Area High School",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477znr001aqbp2lt78ko4a",
+   "title": "Willow Lane PTO Meeting",
+   "description": "Agenda: family literacy night planning and spring book fair. Free childcare provided.",
+   "date": "2026-12-14T00:00:00.000Z",
+   "time": "6:30 PM",
+   "location": "Willow Lane Library",
+   "category": "Community",
+   "building": "Willow Lane Elementary"
+  },
+  {
+   "id": "cmx477znd000uqbp2mfarsa55",
+   "title": "School Board Work Session",
+   "description": "Agenda: 2027-28 preliminary budget introduction and STEM wing construction update.",
+   "date": "2026-12-15T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477znc000tqbp2nxj95yl0",
+   "title": "Middle School Winter Band & Chorus Concert",
+   "description": "Featuring the sixth-grade band, seventh/eighth-grade band, and the Middle School Select Chorus.",
+   "date": "2026-12-17T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "CGMS Auditorium",
+   "category": "Arts",
+   "building": "Cedar Grove Middle School"
+  },
+  {
+   "id": "cmx477zns001bqbp2l432ufdh",
+   "title": "Elementary Winter Classroom Parties",
+   "description": "Grade-level parties 2:00-3:15 PM. Visitors must pre-register through the Family Portal.",
+   "date": "2026-12-22T00:00:00.000Z",
+   "time": "2:00 PM",
+   "location": "Willow Lane & Fox Meadow",
+   "category": "Schools",
+   "building": "Elementary Schools"
+  },
+  {
+   "id": "cmx477znf000vqbp2xmf893l6",
+   "title": "Winter Recess - Schools Closed",
+   "description": "All district buildings closed to students. Administrative offices closed Dec. 24-25 and Jan. 1.",
+   "date": "2026-12-23T00:00:00.000Z",
+   "time": "All Day",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477znh000wqbp2gtyup0ol",
+   "title": "Classes Resume",
+   "description": "Welcome back! Second quarter continues through January 22.",
+   "date": "2027-01-04T00:00:00.000Z",
+   "time": "Regular Schedule",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477znt001cqbp23h9u4nxg",
+   "title": "Fox Meadow PTO Book Fair",
+   "description": "Family shopping night Tuesday until 7:30 PM. Proceeds support the Fox Meadow library.",
+   "date": "2027-01-06T00:00:00.000Z",
+   "time": "8:00 AM",
+   "location": "Fox Meadow Library",
+   "category": "Community",
+   "building": "Fox Meadow Elementary"
+  },
+  {
+   "id": "cmx477znh000xqbp2w1pa2yuw",
+   "title": "School Board Regular Meeting",
+   "description": "December organizational items ratified; first reading of Policy 815 (Acceptable Use) revision.",
+   "date": "2027-01-12T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477zni000yqbp2ugkm4ppn",
+   "title": "CGMS Spelling Bee Finals",
+   "description": "Classroom champions compete for the district's Scripps regional berth. Families welcome.",
+   "date": "2027-01-13T00:00:00.000Z",
+   "time": "3:30 PM",
+   "location": "CGMS LGI",
+   "category": "Academic",
+   "building": "Cedar Grove Middle School"
+  },
+  {
+   "id": "cmx477znu001dqbp2n897av52",
+   "title": "Eighth Grade High School Planning Night",
+   "description": "Counselors present course selection, graduation requirements, and career pathways to current eighth graders and families.",
+   "date": "2027-01-15T00:00:00.000Z",
+   "time": "6:30 PM",
+   "location": "CGMS Auditorium",
+   "category": "Academic",
+   "building": "Cedar Grove Middle School"
+  },
+  {
+   "id": "cmx477znj000zqbp2r0bz1z56",
+   "title": "Martin Luther King Jr. Day - Day of Service",
+   "description": "No school for students. Volunteer opportunities coordinated through the Community Relations office.",
+   "date": "2027-01-18T00:00:00.000Z",
+   "time": "All Day",
+   "location": "Various Locations",
+   "category": "Community",
+   "building": "Districtwide"
+  },
+  {
+   "id": "cmx477znk0010qbp24o2hk818",
+   "title": "HS Midyear Exams",
+   "description": "January 20-22. Half days for grades 9-12; see exam schedule in the Family Portal.",
+   "date": "2027-01-20T00:00:00.000Z",
+   "time": "7:50 AM",
+   "location": "Cedar Grove Area High School",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477znv001eqbp2m7mqj24c",
+   "title": "End of Second Quarter",
+   "description": "Grades close at 3:00 PM. Report cards issued January 27 through the Family Portal.",
+   "date": "2027-01-22T00:00:00.000Z",
+   "time": "3:00 PM",
+   "location": "Districtwide",
+   "category": "Academic",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477znw001fqbp207jlvo9t",
+   "title": "Report Cards Issued",
+   "description": "Second-quarter report cards available in the Family Portal after 3:00 PM. Paper copies by request.",
+   "date": "2027-01-27T00:00:00.000Z",
+   "time": "3:00 PM",
+   "location": "Online",
+   "category": "Academic",
+   "building": "Districtwide"
+  },
+  {
+   "id": "cmx477znk0011qbp25bbu7k6e",
+   "title": "Kindergarten Registration Opens (2027-28)",
+   "description": "Online registration for children turning five before September 1, 2027. Appointments fill quickly.",
+   "date": "2027-02-02T00:00:00.000Z",
+   "time": "8:00 AM",
+   "location": "Online & School Offices",
+   "category": "Enrollment",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477znx001gqbp2s6r8fach",
+   "title": "FAFSA Completion Night",
+   "description": "One-on-one help completing the FAFSA with PHEAA representatives. Bring 2025 tax documents; Spanish interpretation available.",
+   "date": "2027-02-04T00:00:00.000Z",
+   "time": "6:00 PM",
+   "location": "CGAHS Library Lab",
+   "category": "Community",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zny001hqbp2np4hnc5b",
+   "title": "School Board Regular Meeting",
+   "description": "Agenda: second reading of Policy 815 (Acceptable Use), athletics participation fees review.",
+   "date": "2027-02-09T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477znl0012qbp2ev17adxg",
+   "title": "Teacher In-Service - No School for Students",
+   "description": "Act 80 day. Offices open.",
+   "date": "2027-02-12T00:00:00.000Z",
+   "time": "All Day",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477zny001iqbp2njtt539v",
+   "title": "Presidents Day - No School",
+   "description": "Act 80 in-service day for staff; offices open.",
+   "date": "2027-02-15T00:00:00.000Z",
+   "time": "All Day",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477znz001jqbp20fw6aj0g",
+   "title": "PA FTC State Championship",
+   "description": "Grove Gears robotics competes at Millersville University. Live stream on the district channel.",
+   "date": "2027-02-20T00:00:00.000Z",
+   "time": "8:00 AM",
+   "location": "Millersville University",
+   "category": "Academic",
+   "building": "Cedar Grove Middle School"
+  },
+  {
+   "id": "cmx477znz001kqbp2qg7hlnjb",
+   "title": "Middle School Winter Dance",
+   "description": "Grades 6-8, 6:30-8:30 PM. Tickets $5 in advance; student IDs required.",
+   "date": "2027-02-26T00:00:00.000Z",
+   "time": "6:30 PM",
+   "location": "CGMS Cafetorium",
+   "category": "Schools",
+   "building": "Cedar Grove Middle School"
+  },
+  {
+   "id": "cmx477znm0013qbp2fjldfkut",
+   "title": "CGAHS Science & Engineering Fair",
+   "description": "Over 140 projects on display; public viewing from 5:00-7:30 PM. Awards ceremony at 7:30 PM.",
+   "date": "2027-03-04T00:00:00.000Z",
+   "time": "5:00 PM",
+   "location": "HS Gymnasium",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo1001lqbp2qy9cx6cw",
+   "title": "School Board Regular Meeting",
+   "description": "Agenda: preliminary 2027-28 budget presentation and athletics participation fees review.",
+   "date": "2027-03-09T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477zo1001mqbp23j0k0uhp",
+   "title": "SAT Administration (CGAHS Test Center)",
+   "description": "Spring administration. Register at sat.org; school code 394272.",
+   "date": "2027-03-13T00:00:00.000Z",
+   "time": "7:45 AM",
+   "location": "Cedar Grove Area High School",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477znn0014qbp22wep4mb7",
+   "title": "District Art Show Opening Reception",
+   "description": "Student work from all four schools, curated by the district art department.",
+   "date": "2027-03-18T00:00:00.000Z",
+   "time": "6:00 PM",
+   "location": "HS Auditorium Lobby",
+   "category": "Arts",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo3001qqbp2y34ylnn0",
+   "title": "Spring Recess - Schools Closed",
+   "description": "No school for students April 2-9. Offices closed April 2 and 9.",
+   "date": "2027-04-02T00:00:00.000Z",
+   "time": "All Day",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477zo2001oqbp2aypizsjg",
+   "title": "School Board Work Session",
+   "description": "Agenda: final 2027-28 budget review and STEM wing construction update.",
+   "date": "2027-04-06T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477zo2001nqbp2kumhsurr",
+   "title": "PSSA English Language Arts Window (Grades 3-8)",
+   "description": "Assessment window April 12-16. Make-ups April 19-23. Please schedule appointments outside testing mornings.",
+   "date": "2027-04-12T00:00:00.000Z",
+   "time": "9:00 AM",
+   "location": "Elementary & Middle Schools",
+   "category": "Academic",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477zo3001pqbp29b8lh308",
+   "title": "PSSA Mathematics & Science Window",
+   "description": "Math grades 3-8, April 19-23; Science grades 4 and 8, April 26-30.",
+   "date": "2027-04-19T00:00:00.000Z",
+   "time": "9:00 AM",
+   "location": "Elementary & Middle Schools",
+   "category": "Academic",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477znn0015qbp286ep7oj0",
+   "title": "Spring Musical: 'Into the Woods'",
+   "description": "The CGAHS Theater Program presents Stephen Sondheim's musical. April 23-25; tickets $10/$7.",
+   "date": "2027-04-23T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "HS Auditorium",
+   "category": "Arts",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo9001vqbp2h7x4mr8m",
+   "title": "NHS Induction Ceremony",
+   "description": "Forty-one new members to be inducted. Reception follows in the cafeteria.",
+   "date": "2027-04-29T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "CGAHS Auditorium",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo6001rqbp2ysstrs4i",
+   "title": "AP Examinations Begin",
+   "description": "May 3-14: US Government, Biology, English Literature, Calculus AB, Statistics, and Environmental Science.",
+   "date": "2027-05-03T00:00:00.000Z",
+   "time": "8:00 AM",
+   "location": "Cedar Grove Area High School",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo8001tqbp2i3cuvn6y",
+   "title": "Junior-Senior Prom",
+   "description": "Theme: 'Moonlight on the Canal.' Grand march at 5:30 PM in the auditorium; doors close at 8:00 PM.",
+   "date": "2027-05-08T00:00:00.000Z",
+   "time": "6:00 PM",
+   "location": "Heritage Hall, Troy",
+   "category": "Schools",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo7001sqbp2e8tyrfp4",
+   "title": "Keystone Exam Window",
+   "description": "Literature, Algebra I, and Biology. All students currently enrolled in the associated courses test.",
+   "date": "2027-05-12T00:00:00.000Z",
+   "time": "8:00 AM",
+   "location": "Cedar Grove Area High School",
+   "category": "Academic",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zo9001uqbp2243o7h0f",
+   "title": "School Board Regular Meeting & Final Budget Adoption",
+   "description": "Final 2027-28 General Fund budget adopted; tax levy resolution.",
+   "date": "2027-05-13T00:00:00.000Z",
+   "time": "7:00 PM",
+   "location": "Administration Board Room",
+   "category": "School Board",
+   "building": "District Office"
+  },
+  {
+   "id": "cmx477zno0016qbp2xttuctnv",
+   "title": "Commencement - Class of 2027",
+   "description": "Doors open at 5:30 PM. Each graduate receives six tickets; streaming available on the district channel.",
+   "date": "2027-05-21T00:00:00.000Z",
+   "time": "6:30 PM",
+   "location": "Eagle Stadium",
+   "category": "District",
+   "building": "Cedar Grove Area High School"
+  },
+  {
+   "id": "cmx477zoa001wqbp2a0c6gggq",
+   "title": "Memorial Day - Schools Closed",
+   "description": "No school for students or staff.",
+   "date": "2027-05-31T00:00:00.000Z",
+   "time": "All Day",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477zob001xqbp2bnzcdnmb",
+   "title": "Last Student Day / Early Dismissal",
+   "description": "Fourth quarter ends. Dismissal: elementary 12:15 PM, middle/high 12:45 PM. Report cards June 14.",
+   "date": "2027-06-10T00:00:00.000Z",
+   "time": "12:15 PM",
+   "location": "Districtwide",
+   "category": "District",
+   "building": "All Schools"
+  },
+  {
+   "id": "cmx477zoz001yqbp25ygqrqvo",
+   "title": "Cedar Grove FFA Chapter Banquet",
+   "description": "Annual awards banquet; chapter degree ceremonies and officer installation. RSVP by June 1.",
+   "date": "2027-06-12T00:00:00.000Z",
+   "time": "6:00 PM",
+   "location": "CGAHS Cafeteria",
+   "category": "Community",
+   "building": "Cedar Grove Area High School"
+  }
+ ]
+}
