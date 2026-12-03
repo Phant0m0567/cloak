@@ -1,0 +1,124 @@
+{
+  "posts": [
+    {
+      "id": "lf-012",
+      "account": "athletics",
+      "author": "CGAHS Athletics",
+      "time": "Yesterday",
+      "text": "Eagle Stadium lights are back on Friday night for round two of the District 4 playoffs. Kickoff is 7:00 PM vs. Athens — tickets $5 adults / $3 students at the gate, and season passes are honored. Bundle up and be loud, Eagle Nation.",
+      "image": "/images/stadium.jpg",
+      "likes": 128,
+      "comments": 17
+    },
+    {
+      "id": "lf-011",
+      "account": "willow-lane",
+      "author": "Willow Lane Elementary",
+      "time": "3 days ago",
+      "text": "Mrs. Kowalski's kindergarten class checked off its 100th read-aloud of the year today. The paper chain around the classroom door now stretches into the hallway. Next milestone: 150 books and a pajama day.",
+      "image": "/images/kindergarten.jpg",
+      "likes": 96,
+      "comments": 9
+    },
+    {
+      "id": "lf-010",
+      "account": "cgahs",
+      "author": "Cedar Grove Area High School",
+      "time": "4 days ago",
+      "text": "Send-off scheduled for Friday, 8:15 AM in the senior lot as Team 4021 Grove Circuit heads to the FIRST Tech Challenge state championship. The robot will make one lap of the bus loop. Congratulations, builders.",
+      "image": "/images/computers.jpg",
+      "likes": 143,
+      "comments": 22
+    },
+    {
+      "id": "lf-009",
+      "account": "nutrition",
+      "author": "CGASD Food & Nutrition",
+      "time": "5 days ago",
+      "text": "December breakfast and lunch menus are posted on the Food & Nutrition page. This week's feature: the ever-popular chicken patty sandwich with steamed broccoli and chilled peaches. Menus are subject to change when snow days move the cycle.",
+      "image": "/images/cafeteriaLine.webp",
+      "likes": 54,
+      "comments": 6
+    },
+    {
+      "id": "lf-008",
+      "account": "fox-meadow",
+      "author": "Fox Meadow Elementary",
+      "time": "6 days ago",
+      "text": "Third grade wrapped its Pennsylvania folk art unit by painting barn quilts now hanging in the front lobby. Thank you to the Chestnut Township Historical Society for lending the pattern books that started it all.",
+      "image": "/images/art.jpg",
+      "likes": 87,
+      "comments": 5
+    },
+    {
+      "id": "lf-007",
+      "account": "district",
+      "author": "Cedar Grove Area School District",
+      "time": "1 week ago",
+      "text": "Reminder: all four schools dismiss two hours early this Friday for teacher in-service (Act 80 day). After-school childcare at both elementary buildings runs its regular schedule, and late buses will depart at the early time.",
+      "image": "/images/buses.jpg",
+      "likes": 73,
+      "comments": 14
+    },
+    {
+      "id": "lf-006",
+      "account": "cgms",
+      "author": "Cedar Grove Middle School",
+      "time": "1 week ago",
+      "text": "The CGMS Jazz Band Winter Coffee House is this Thursday at 6:30 PM in the middle school cafeteria. Free admission, hot chocolate, and baked goods from the 8th grade class trip committee. Come early for a seat.",
+      "image": "/images/music.jpg",
+      "likes": 68,
+      "comments": 4
+    },
+    {
+      "id": "lf-005",
+      "account": "cgahs",
+      "author": "Cedar Grove Area High School",
+      "time": "1 week ago",
+      "text": "Construction trades students passed their electrical rough-in inspection on the tiny house project this week. Next up: insulation and drywall. The finished home is auctioned each May to fund next year's build.",
+      "image": "/images/cteWorkshop.jpg",
+      "likes": 112,
+      "comments": 8
+    },
+    {
+      "id": "lf-004",
+      "account": "transportation",
+      "author": "CGASD Transportation",
+      "time": "2 weeks ago",
+      "text": "First snow of the season and all 48 routes ran within five minutes of schedule this morning. A shout-out to our drivers, aides, and the garage crew who were on the lots before 4:30 AM. Families: please allow a few extra minutes at stops all week.",
+      "image": "/images/busFleet.jpg",
+      "likes": 194,
+      "comments": 26
+    },
+    {
+      "id": "lf-003",
+      "account": "district",
+      "author": "Cedar Grove Area School District",
+      "time": "2 weeks ago",
+      "text": "It's School Board Recognition Week. Nine directors volunteer hundreds of hours each year — committees, budgets, policy, and two handfuls of ribbon cuttings. Thank you for your service to Cedar Grove students.",
+      "image": "/images/boardRoom.jpg",
+      "likes": 101,
+      "comments": 11
+    },
+    {
+      "id": "lf-002",
+      "account": "cgms",
+      "author": "Cedar Grove Middle School",
+      "time": "2 weeks ago",
+      "text": "Science Olympiad regionals roster is posted outside Room 114. Twenty-two students will represent CGMS across 14 events in February. Practice runs Tuesdays and Thursdays until 4:30 — ride passes are in the office.",
+      "image": "/images/science.jpg",
+      "likes": 59,
+      "comments": 3
+    },
+    {
+      "id": "lf-001",
+      "account": "willow-lane",
+      "author": "Willow Lane Elementary",
+      "time": "3 weeks ago",
+      "text": "The Golden Eagle Readers visited first grade this morning — fourteen high school volunteers, a wagon full of picture books, and one very popular reading fort. The program returns the first Friday of every month.",
+      "image": "/images/library.jpg",
+      "likes": 133,
+      "comments": 12
+    }
+  ]
+}
