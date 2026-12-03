@@ -18,7 +18,7 @@ export const DISTRICT = {
   email: "info@cgasd.org",
   hours: "Monday-Friday, 7:30 AM - 4:30 PM",
   mascot: "Eagles",
-  colors: ["Forest Green", "Gold"],
+  colors: ["Navy Blue", "Gold"],
   classification: "PIAA District 4, Class AAAA",
   county: "Bradford County",
   websiteTagline: "A rural public school district serving the Borough of Cedar Grove and Chestnut, Fox, and Willow Townships",

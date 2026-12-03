@@ -56,6 +56,17 @@ export type LiveFeedPost = {
   comments: number;
 };
 
+export type GalleryPhoto = { src: string; alt: string; caption: string };
+
+export type GalleryAlbum = {
+  id: string;
+  title: string;
+  date: string;
+  photographer: string;
+  cover: string;
+  photos: GalleryPhoto[];
+};
+
 /* ---------------- Fetchers ---------------- */
 
 /* All content is served from JSON documents in /public/data. */
@@ -117,10 +128,22 @@ async function fetchLiveFeed(): Promise<{ posts: LiveFeedPost[] }> {
   return getJSON("/data/livefeed.json");
 }
 
+async function fetchGallery(): Promise<{ albums: GalleryAlbum[] }> {
+  return getJSON("/data/gallery.json");
+}
+
 export function useLiveFeed() {
   return useQuery({
     queryKey: ["livefeed"],
     queryFn: fetchLiveFeed,
+    staleTime: 5 * 60 * 1000,
+  });
+}
+
+export function useGallery() {
+  return useQuery({
+    queryKey: ["gallery"],
+    queryFn: fetchGallery,
     staleTime: 5 * 60 * 1000,
   });
 }

@@ -1,0 +1,94 @@
+{
+  "albums": [
+    {
+      "id": "first-day-2026",
+      "title": "First Day of School 2026",
+      "date": "2026-08-25T08:00:00.000Z",
+      "photographer": "District Communications",
+      "cover": "/images/elementary-classroom.jpg",
+      "photos": [
+        { "src": "/images/buses.jpg", "alt": "Buses arriving at the Willow Lane loop on the first morning", "caption": "6:52 AM — the first buses roll into the Willow Lane loop" },
+        { "src": "/images/willowBuilding.jpg", "alt": "Willow Lane Elementary entrance with new banner", "caption": "New kindergartners and their families at the Willow Lane front doors" },
+        { "src": "/images/elementaryClassroom.jpg", "alt": "Elementary students writing at a shared table", "caption": "Mrs. Novak's 2nd graders open their new journals" },
+        { "src": "/images/kindergarten.jpg", "alt": "Kindergarten classroom ready for students", "caption": "Room 104, ready for its 23rd first day" },
+        { "src": "/images/playground.jpg", "alt": "Students on the playground at recess", "caption": "First recess of the year at Fox Meadow" },
+        { "src": "/images/hsBuilding.jpg", "alt": "High school building on the first day", "caption": "Seniors take the front row of the HS circle for the traditional photo" }
+      ]
+    },
+    {
+      "id": "homecoming-2026",
+      "title": "Homecoming 2026",
+      "date": "2026-10-10T12:00:00.000Z",
+      "photographer": "CGAHS Media Arts Program",
+      "cover": "/images/stadium2.jpg",
+      "photos": [
+        { "src": "/images/townAerial.jpg", "alt": "Aerial view of Cedar Grove during homecoming week", "caption": "Main Street storefronts painted navy and gold for spirit week" },
+        { "src": "/images/stadium.jpg", "alt": "Eagle Stadium crowd during homecoming game", "caption": "4,100 strong at Eagle Stadium for the Friday night win over Troy" },
+        { "src": "/images/stadium2.jpg", "alt": "Homecoming halftime show", "caption": "Halftime — the Marching Eagle Band debuts 'Pennsylvania Skies'" },
+        { "src": "/images/track.jpg", "alt": "Track and field area during the pep rally", "caption": "Pep rally relay, staff vs. seniors (staff lost, again)" },
+        { "src": "/images/soccer.jpg", "alt": "Soccer match action", "caption": "Saturday alumni match under the lights" },
+        { "src": "/images/gym.jpg", "alt": "Gym decorated for homecoming dance", "caption": "The main gym, transformed for the Saturday dance" }
+      ]
+    },
+    {
+      "id": "fall-athletics-2026",
+      "title": "Fall Athletics 2026",
+      "date": "2026-11-04T12:00:00.000Z",
+      "photographer": "Mr. Dan Caddick, Athletics Office",
+      "cover": "/images/soccer.jpg",
+      "photos": [
+        { "src": "/images/soccer.jpg", "alt": "Boys varsity soccer district quarterfinal", "caption": "District 4 quarterfinal — Eagles advance on penalties" },
+        { "src": "/images/track.jpg", "alt": "Cross country runners on the course", "caption": "Cross country takes 3rd at the Bradford County meet" },
+        { "src": "/images/gym.jpg", "alt": "Volleyball match in the main gym", "caption": "Volleyball senior night in the main gym" },
+        { "src": "/images/stadium.jpg", "alt": "Varsity football under the lights", "caption": "Week 9 under the lights at Eagle Stadium" },
+        { "src": "/images/busFleet.jpg", "alt": "Team bus at the transportation center", "caption": "Bus 27 heads to Williamsport for the playoff road trip" },
+        { "src": "/images/stadium2.jpg", "alt": "Practice field at dusk", "caption": "Thursday walkthrough as the fog rolls in" }
+      ]
+    },
+    {
+      "id": "arts-showcase-2026",
+      "title": "Band & Theater Fall Showcase",
+      "date": "2026-11-20T12:00:00.000Z",
+      "photographer": "District Communications",
+      "cover": "/images/music.jpg",
+      "photos": [
+        { "src": "/images/music.jpg", "alt": "Concert band performing on stage", "caption": "The HS Concert Band opens with 'Armenian Dances'" },
+        { "src": "/images/theater.jpg", "alt": "Theater production on the auditorium stage", "caption": "CGMS Drama Club presents 'Our Town' — sold-out both nights" },
+        { "src": "/images/art.jpg", "alt": "Student art display in the lobby", "caption": "AP Studio Art display in the auditorium lobby" },
+        { "src": "/images/library.jpg", "alt": "String quartet performing in the library", "caption": "Jazz combo sets up in the HS library for the reception" },
+        { "src": "/images/classroom.jpg", "alt": "Students rehearsing", "caption": "Chamber choir warms up before curtain" },
+        { "src": "/images/hsBuilding.jpg", "alt": "Audience arriving at the high school auditorium", "caption": "Doors open — 600 seats, standing room by 6:45" }
+      ]
+    },
+    {
+      "id": "cte-open-house-2026",
+      "title": "CTE Open House",
+      "date": "2026-11-12T12:00:00.000Z",
+      "photographer": "Mr. Gene Houser, CTE Director",
+      "cover": "/images/cteWorkshop.jpg",
+      "photos": [
+        { "src": "/images/cteWorkshop.jpg", "alt": "Welding demonstration at the open house", "caption": "Live welding demos ran all evening in Bay 2" },
+        { "src": "/images/cteConstruction.jpg", "alt": "Instructor guiding a student in construction trades", "caption": "Mr. Kessler walks families through the tiny house build" },
+        { "src": "/images/computers.jpg", "alt": "Cybersecurity lab demonstration", "caption": "Cybersecurity club demos the capture-the-flag server" },
+        { "src": "/images/science.jpg", "alt": "Health careers lab demonstration", "caption": "Health careers students run vitals stations for visitors" },
+        { "src": "/images/staffHelpingStudent.jpg", "alt": "Teacher helping a student at a computer", "caption": "Business department showcases the dual-enrollment track" },
+        { "src": "/images/teacher.jpg", "alt": "Teacher speaking with visiting family", "caption": "Over 300 visitors toured the shops this year — a record" }
+      ]
+    },
+    {
+      "id": "service-week-2026",
+      "title": "Eagles Give Back Week",
+      "date": "2026-11-08T12:00:00.000Z",
+      "photographer": "National Honor Society",
+      "cover": "/images/staffHelpingStudent.jpg",
+      "photos": [
+        { "src": "/images/cafeteria.jpg", "alt": "Students packing food boxes in the cafeteria", "caption": "NHS packs 1,200 weekend meal boxes in the HS cafeteria" },
+        { "src": "/images/townAerial.jpg", "alt": "Aerial view of community clean-up sites", "caption": "Crews spread across 14 cleanup sites in the borough and townships" },
+        { "src": "/images/elementaryClassroom.jpg", "alt": "Older students reading with elementary students", "caption": "Big Eagles read with little Eagles at Fox Meadow" },
+        { "src": "/images/playground.jpg", "alt": "Volunteers repainting playground equipment", "caption": "Senior volunteers repaint the Willow Lane playground railings" },
+        { "src": "/images/busFleet.jpg", "alt": "Buses loaded for food delivery routes", "caption": "Bus drivers volunteer to run the pantry delivery routes" },
+        { "src": "/images/classroom.jpg", "alt": "Students writing thank you cards", "caption": "Kindness cards made for local veterans and first responders" }
+      ]
+    }
+  ]
+}

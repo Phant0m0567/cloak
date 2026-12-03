@@ -89,6 +89,36 @@ const SLIDES: Slide[] = [
   },
 ];
 
+const TESTIMONIALS = [
+  {
+    quote:
+      "The teachers at Fox Meadow knew my daughter's name by the second day of kindergarten. Three years later, they still ask how her soccer season is going.",
+    name: "Sarah Bedell",
+    detail: "Parent of two · Fox Meadow & CGMS",
+  },
+  {
+    quote:
+      "The welding certifications I earned in the CTE shop paid for my associate degree. I came back to teach in the same bay where I started.",
+    name: "Marcus Tate",
+    detail: "CGAHS Class of 2017 · Construction Trades Instructor",
+  },
+  {
+    quote:
+      "From first reading flags to senior night on the gridiron, this district shows up for its kids. It is why our family moved here.",
+    name: "The Ortiz Family",
+    detail: "Willow Lane parents · Chestnut Township",
+  },
+];
+
+const GALLERY_TILES = [
+  { src: IMAGES.graduation, alt: "Graduates celebrating at commencement" },
+  { src: IMAGES.science, alt: "Students working in the chemistry lab" },
+  { src: IMAGES.music, alt: "Concert band performing on stage" },
+  { src: IMAGES.stadium, alt: "Eagle Stadium under the Friday night lights" },
+  { src: IMAGES.kindergarten, alt: "Kindergarten classroom during centers" },
+  { src: IMAGES.cteWorkshop, alt: "Student welding in the CTE workshop" },
+];
+
 export function HomeView({ navigate }: { navigate: (to: string) => void }) {
   const { data: newsData, isLoading: newsLoading } = useNews({ limit: 7 });
   const { data: eventsData, isLoading: eventsLoading } = useEvents({ limit: 6 });
@@ -463,6 +493,58 @@ export function HomeView({ navigate }: { navigate: (to: string) => void }) {
               )}
             </>
           )}
+        </section>
+        <hr className="my-12 border-border" aria-hidden />
+
+        {/* ---------- Around the District gallery strip ---------- */}
+        <section aria-labelledby="gallery-heading">
+          <SectionHeading
+            kicker="Photo Gallery"
+            title="Around the District"
+            action={
+              <Button variant="outline" onClick={() => navigate("#/gallery")}>
+                View Full Gallery <ArrowRight className="ml-1 h-4 w-4" />
+              </Button>
+            }
+          />
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {GALLERY_TILES.map((t) => (
+              <button
+                key={t.src}
+                onClick={() => navigate("#/gallery")}
+                className="group relative h-32 overflow-hidden rounded-md border border-border sm:h-40"
+                aria-label={`Open the photo gallery — ${t.alt}`}
+              >
+                <img
+                  src={t.src}
+                  alt={t.alt}
+                  className="h-full w-full object-cover transition duration-300 group-hover:scale-110"
+                />
+                <span className="absolute inset-0 bg-primary/0 transition group-hover:bg-primary/25" aria-hidden />
+              </button>
+            ))}
+          </div>
+        </section>
+
+        {/* ---------- Voices of Cedar Grove ---------- */}
+        <section className="mt-14" aria-labelledby="voices-heading">
+          <SectionHeading kicker="Voices of Cedar Grove" title="What Our Community Says" />
+          <div className="grid gap-5 md:grid-cols-3">
+            {TESTIMONIALS.map((t) => (
+              <figure
+                key={t.name}
+                className="flex flex-col rounded-md border border-border bg-card p-5 shadow-sm"
+              >
+                <blockquote className="flex-1 text-[13.5px] leading-relaxed text-foreground/85">
+                  &ldquo;{t.quote}&rdquo;
+                </blockquote>
+                <figcaption className="mt-4 border-t border-border pt-3">
+                  <p className="text-[13px] font-bold text-primary">{t.name}</p>
+                  <p className="text-[11.5px] text-muted-foreground">{t.detail}</p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </section>
       </div>
 

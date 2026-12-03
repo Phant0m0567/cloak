@@ -9,7 +9,7 @@ export function DistrictCrest({ className = "h-12 w-12" }: { className?: string 
       {/* Shield */}
       <path
         d="M8 8 H92 V64 C92 88 72 100 50 106 C28 100 8 88 8 64 Z"
-        fill="#1b3a2a"
+        fill="#1b3054"
         stroke="#c9a227"
         strokeWidth="5"
       />

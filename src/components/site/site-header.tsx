@@ -17,6 +17,7 @@ export const NAV: NavItem[] = [
       { label: "Mission & Vision", href: "#/about#mission" },
       { label: "District Leadership", href: "#/about#leadership" },
       { label: "History", href: "#/about#history" },
+      { label: "Documents & Forms", href: "#/documents" },
       { label: "Employment", href: "#/about#employment" },
     ],
   },
@@ -68,6 +69,7 @@ export const NAV: NavItem[] = [
     children: [
       { label: "Live Feed", href: "#/#live-feed" },
       { label: "District News", href: "#/news" },
+      { label: "Photo Gallery", href: "#/gallery" },
     ],
   },
   { label: "Calendar", href: "#/calendar" },

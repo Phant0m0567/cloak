@@ -23,6 +23,8 @@ import { ContactView } from "@/components/views/contact-view";
 import NutritionView from "@/components/views/nutrition-view";
 import TransportationView from "@/components/views/transportation-view";
 import EmploymentView from "@/components/views/employment-view";
+import { GalleryView } from "@/components/views/gallery-view";
+import { DocumentsView } from "@/components/views/documents-view";
 import SearchView from "@/components/views/search-view";
 import { PageHero } from "@/components/site/page-hero";
 import { IMAGES } from "@/lib/images";
@@ -73,6 +75,8 @@ export default function Page() {
       "/nutrition": "Food & Nutrition Services",
       "/transportation": "Transportation",
       "/employment": "Employment",
+      "/gallery": "Photo Gallery",
+      "/documents": "Documents & Forms",
       "/search": "Search",
     };
     document.title = `${labels[seg] ?? "Page Not Found"} | Cedar Grove Area School District`;
@@ -122,6 +126,10 @@ export default function Page() {
         return <TransportationView navigate={navigate} />;
       case "/employment":
         return <EmploymentView navigate={navigate} />;
+      case "/gallery":
+        return <GalleryView navigate={navigate} />;
+      case "/documents":
+        return <DocumentsView navigate={navigate} />;
       case "/search":
         return <SearchView query={query.q ?? ""} navigate={navigate} />;
       default:

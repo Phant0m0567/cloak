@@ -17,6 +17,8 @@ const DISTRICT_LINKS = [
   { label: "About Our District", href: "#/about" },
   { label: "Academics & Curriculum", href: "#/academics" },
   { label: "District News", href: "#/news" },
+  { label: "Photo Gallery", href: "#/gallery" },
+  { label: "Documents & Forms", href: "#/documents" },
   { label: "District Calendar", href: "#/calendar" },
   { label: "Athletics", href: "#/athletics" },
   { label: "Contact Us", href: "#/contact" },
