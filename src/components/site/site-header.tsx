@@ -62,7 +62,14 @@ export const NAV: NavItem[] = [
     ],
   },
   { label: "School Board", href: "#/board" },
-  { label: "News", href: "#/news" },
+  {
+    label: "News",
+    href: "#/news",
+    children: [
+      { label: "Live Feed", href: "#/#live-feed" },
+      { label: "District News", href: "#/news" },
+    ],
+  },
   { label: "Calendar", href: "#/calendar" },
   { label: "Contact", href: "#/contact" },
 ];

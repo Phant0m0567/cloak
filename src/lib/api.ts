@@ -45,11 +45,20 @@ export type Announcement = {
   active: boolean;
 };
 
+export type LiveFeedPost = {
+  id: string;
+  account: string;
+  author: string;
+  time: string;
+  text: string;
+  image: string | null;
+  likes: number;
+  comments: number;
+};
+
 /* ---------------- Fetchers ---------------- */
 
-/* The site deploys as a fully static export (Cloudflare Pages), so all data
-   is read from JSON snapshots in /public/data, generated from the database
-   with `bun run data:snapshot`. */
+/* All content is served from JSON documents in /public/data. */
 
 async function getJSON<T>(url: string): Promise<T> {
   const res = await fetch(url);
@@ -102,6 +111,18 @@ async function fetchArticle(slug: string): Promise<{ article: NewsArticle }> {
 
 async function fetchAnnouncements(): Promise<{ announcements: Announcement[] }> {
   return getJSON("/data/announcements.json");
+}
+
+async function fetchLiveFeed(): Promise<{ posts: LiveFeedPost[] }> {
+  return getJSON("/data/livefeed.json");
+}
+
+export function useLiveFeed() {
+  return useQuery({
+    queryKey: ["livefeed"],
+    queryFn: fetchLiveFeed,
+    staleTime: 5 * 60 * 1000,
+  });
 }
 
 export function useAnnouncements() {

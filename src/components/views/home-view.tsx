@@ -1,9 +1,12 @@
 "use client";
 
+import { useState } from "react";
 import { IMAGES } from "@/lib/images";
 import { DISTRICT, SCHOOLS, FAST_FACTS, MISSION } from "@/lib/district";
-import { useNews, useEvents, fmtDate, fmtDateShort } from "@/lib/api";
+import { useNews, useEvents, useLiveFeed, fmtDate, fmtDateShort } from "@/lib/api";
 import { SectionHeading } from "@/components/site/page-hero";
+import { HeroCarousel, type Slide } from "@/components/site/hero-carousel";
+import { DistrictCrest } from "@/components/site/district-crest";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Badge } from "@/components/ui/badge";
@@ -19,11 +22,78 @@ import {
   GraduationCap,
   Trophy,
   Menu as MenuIcon,
+  Heart,
+  MessageCircle,
+  Share2,
+  Smartphone,
+  Apple,
+  Play,
 } from "lucide-react";
+
+const SLIDES: Slide[] = [
+  {
+    image: IMAGES.heroDistrict,
+    alt: "The original 1956 Cedar Grove Area High School building framed by mature trees",
+    kicker: `Serving Cedar Grove since ${DISTRICT.established}`,
+    title: DISTRICT.name,
+    text: `${DISTRICT.websiteTagline} — educating 2,964 Eagles across four schools, every day.`,
+    ctas: [
+      { label: "Enroll a Student", href: "#/enrollment", style: "gold" },
+      { label: "Family Portal", href: "#/parents", style: "outline" },
+      { label: "District News", href: "#/news", style: "outline" },
+    ],
+  },
+  {
+    image: IMAGES.stadium,
+    alt: "Eagle Stadium lit up for a Friday night football game",
+    kicker: "Eagle Athletics",
+    title: "Friday Nights at Eagle Stadium",
+    text: "PIAA District 4 varsity action all year long — fall lights, winter gyms, and spring tracks. Tickets at the gate, season passes in the activities office.",
+    ctas: [
+      { label: "Athletics & Tickets", href: "#/athletics", style: "gold" },
+      { label: "Team Schedules", href: "#/athletics#schedule", style: "outline" },
+    ],
+  },
+  {
+    image: IMAGES.graduation,
+    alt: "Graduates in caps and gowns celebrating at commencement",
+    kicker: "Class of 2026",
+    title: "94.7% Graduation Rate",
+    text: "Every Eagle, every path — college, career, military, or apprenticeship. Our counselors build a plan with each student starting in 8th grade.",
+    ctas: [
+      { label: "About Our District", href: "#/about", style: "gold" },
+      { label: "Academics", href: "#/academics", style: "outline" },
+    ],
+  },
+  {
+    image: IMAGES.cteWorkshop,
+    alt: "A student welding in the career and technical education workshop",
+    kicker: "Career & Technical Education",
+    title: "Learning That Works",
+    text: "Welding, construction trades, health careers, robotics, and business — hands-on programs that end in certifications, not just credits.",
+    ctas: [
+      { label: "Explore Programs", href: "#/academics#programs", style: "gold" },
+      { label: "Graduation Requirements", href: "#/academics#graduation", style: "outline" },
+    ],
+  },
+  {
+    image: IMAGES.kindergarten,
+    alt: "A kindergarten classroom ready for the first day of school",
+    kicker: "Now Enrolling",
+    title: "K-5 Registration Opens January 12",
+    text: "Willow Lane and Fox Meadow Elementary welcome the Class of 2039. Register early — building placement letters go out in March.",
+    ctas: [
+      { label: "Enroll a Student", href: "#/enrollment", style: "gold" },
+      { label: "Our Schools", href: "#/schools", style: "outline" },
+    ],
+  },
+];
 
 export function HomeView({ navigate }: { navigate: (to: string) => void }) {
   const { data: newsData, isLoading: newsLoading } = useNews({ limit: 7 });
   const { data: eventsData, isLoading: eventsLoading } = useEvents({ limit: 6 });
+  const { data: feedData, isLoading: feedLoading } = useLiveFeed();
+  const [feedCount, setFeedCount] = useState(8);
 
   const articles = newsData?.articles ?? [];
   const featured = articles[0];
@@ -31,56 +101,13 @@ export function HomeView({ navigate }: { navigate: (to: string) => void }) {
   const headlines = articles.slice(3);
 
   const events = eventsData?.events ?? [];
+  const posts = feedData?.posts ?? [];
+  const visiblePosts = posts.slice(0, feedCount);
 
   return (
     <>
-      {/* ---------- Hero ---------- */}
-      <section className="relative">
-        <img
-          src={IMAGES.heroDistrict}
-          alt="The original 1956 Cedar Grove Area High School building framed by mature trees"
-          className="h-[380px] w-full object-cover sm:h-[440px] lg:h-[500px]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/55 to-primary/20" aria-hidden />
-        <div className="absolute inset-0 flex items-center">
-          <div className="mx-auto w-full max-w-7xl px-4">
-            <div className="max-w-2xl">
-              <p className="mb-3 inline-flex items-center gap-2 rounded-sm bg-gold px-3 py-1 text-[12px] font-bold uppercase tracking-[0.14em] text-primary">
-                Serving Cedar Grove since {DISTRICT.established}
-              </p>
-              <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-5xl">
-                {DISTRICT.name}
-              </h1>
-              <p className="mt-3 font-display text-lg italic text-gold">{DISTRICT.motto}</p>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/85 sm:text-base">
-                {DISTRICT.websiteTagline} — educating 2,964 Eagles across four schools, every day.
-              </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Button
-                  onClick={() => navigate("#/enrollment")}
-                  className="bg-gold text-primary hover:bg-gold/90"
-                >
-                  Enroll a Student <ArrowRight className="ml-1 h-4 w-4" />
-                </Button>
-                <Button
-                  onClick={() => navigate("#/parents")}
-                  variant="outline"
-                  className="border-white/60 bg-white/10 text-white hover:bg-white hover:text-primary"
-                >
-                  Family Portal
-                </Button>
-                <Button
-                  onClick={() => navigate("#/news")}
-                  variant="outline"
-                  className="border-white/60 bg-transparent text-white hover:bg-white/15 hover:text-white"
-                >
-                  District News
-                </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* ---------- Hero carousel ---------- */}
+      <HeroCarousel slides={SLIDES} navigate={navigate} />
 
       {/* ---------- Fast facts strip ---------- */}
       <section className="bg-primary text-primary-foreground" aria-label="District fast facts">
@@ -336,8 +363,8 @@ export function HomeView({ navigate }: { navigate: (to: string) => void }) {
               </p>
               <div className="mt-3 grid grid-cols-2 gap-2">
                 {[
-                  { icon: Bus, label: "Bus Routes", href: "#/parents" },
-                  { icon: MenuIcon, label: "Menus", href: "#/parents" },
+                  { icon: Bus, label: "Bus Routes", href: "#/transportation" },
+                  { icon: MenuIcon, label: "Cafeteria Menus", href: "#/nutrition" },
                   { icon: Users, label: "Staff Directory", href: "#/staff" },
                   { icon: GraduationCap, label: "Enrollment", href: "#/enrollment" },
                   { icon: Trophy, label: "Athletics", href: "#/athletics" },
@@ -362,14 +389,118 @@ export function HomeView({ navigate }: { navigate: (to: string) => void }) {
               />
               <div className="bg-card px-3 py-2 text-[11.5px] text-muted-foreground">
                 48 daily routes serve 142 square miles.{" "}
-                <button onClick={() => navigate("#/parents")} className="font-semibold text-primary hover:underline">
+                <button onClick={() => navigate("#/transportation")} className="font-semibold text-primary hover:underline">
                   Transportation info
                 </button>
               </div>
             </div>
           </div>
         </section>
+
+        <hr className="my-12 border-border" aria-hidden />
+
+        {/* ---------- Live Feed ---------- */}
+        <section id="live-feed" aria-labelledby="feed-heading" className="scroll-mt-32">
+          <SectionHeading
+            kicker="What&rsquo;s Happening Around the District"
+            title="Live Feed"
+            action={
+              <Button variant="link" onClick={() => navigate("#/news")} className="text-primary">
+                More stories <ArrowRight className="ml-1 h-4 w-4" />
+              </Button>
+            }
+          />
+          {feedLoading ? (
+            <div className="grid gap-5 sm:grid-cols-2">
+              <Skeleton className="h-64 w-full" />
+              <Skeleton className="h-64 w-full" />
+              <Skeleton className="h-64 w-full" />
+              <Skeleton className="h-64 w-full" />
+            </div>
+          ) : (
+            <>
+              <div className="grid gap-5 sm:grid-cols-2">
+                {visiblePosts.map((p) => (
+                  <article
+                    key={p.id}
+                    className="flex flex-col rounded-md border border-border bg-card shadow-sm transition hover:shadow-md"
+                  >
+                    <header className="flex items-center gap-3 border-b border-border/60 px-4 py-3">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary">
+                        <DistrictCrest className="h-7 w-7" />
+                      </span>
+                      <div className="min-w-0">
+                        <p className="truncate text-[13.5px] font-bold text-primary">{p.author}</p>
+                        <p className="text-[11.5px] text-muted-foreground">{p.time}</p>
+                      </div>
+                    </header>
+                    <div className="flex-1 px-4 py-3">
+                      <p className="text-[13.5px] leading-relaxed text-foreground/85">{p.text}</p>
+                    </div>
+                    {p.image && (
+                      <img src={p.image} alt="" className="h-52 w-full border-y border-border/60 object-cover" />
+                    )}
+                    <footer className="flex items-center gap-5 px-4 py-2.5 text-[12px] font-medium text-muted-foreground">
+                      <span className="inline-flex items-center gap-1.5">
+                        <Heart className="h-3.5 w-3.5 text-gold" /> {p.likes}
+                      </span>
+                      <span className="inline-flex items-center gap-1.5">
+                        <MessageCircle className="h-3.5 w-3.5" /> {p.comments}
+                      </span>
+                      <span className="ml-auto inline-flex items-center gap-1.5">
+                        <Share2 className="h-3.5 w-3.5" /> Share
+                      </span>
+                    </footer>
+                  </article>
+                ))}
+              </div>
+              {feedCount < posts.length && (
+                <div className="mt-6 text-center">
+                  <Button variant="outline" onClick={() => setFeedCount(posts.length)}>
+                    Load More Posts <ArrowRight className="ml-1 h-4 w-4" />
+                  </Button>
+                </div>
+              )}
+            </>
+          )}
+        </section>
       </div>
+
+      {/* ---------- Mobile app band ---------- */}
+      <section className="bg-primary text-primary-foreground" aria-label="District mobile app">
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-4 py-8 md:flex-row md:justify-between">
+          <div className="flex items-center gap-4 text-center md:text-left">
+            <span className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-md border border-white/20 bg-white/10 sm:flex">
+              <Smartphone className="h-7 w-7 text-gold" aria-hidden />
+            </span>
+            <div>
+              <p className="font-display text-lg font-bold sm:text-xl">
+                Take Cedar Grove with you — the CGASD mobile app
+              </p>
+              <p className="mt-1 text-[13px] text-primary-foreground/75">
+                Push alerts for delays and closings, live cafeteria menus, grade updates, and every
+                athletic schedule in one place.
+              </p>
+            </div>
+          </div>
+          <div className="flex gap-3">
+            <span className="flex items-center gap-2 rounded-md border border-white/30 bg-white px-4 py-2 text-primary shadow-sm">
+              <Apple className="h-5 w-5" aria-hidden />
+              <span className="text-left leading-tight">
+                <span className="block text-[9px] font-medium uppercase tracking-wide">Download on the</span>
+                <span className="block text-[13px] font-bold">App Store</span>
+              </span>
+            </span>
+            <span className="flex items-center gap-2 rounded-md border border-white/30 bg-black px-4 py-2 text-white shadow-sm">
+              <Play className="h-5 w-5 text-gold" aria-hidden />
+              <span className="text-left leading-tight">
+                <span className="block text-[9px] font-medium uppercase tracking-wide">Get it on</span>
+                <span className="block text-[13px] font-bold">Google Play</span>
+              </span>
+            </span>
+          </div>
+        </div>
+      </section>
 
       {/* ---------- Mission band ---------- */}
       <section className="bg-secondary/60 py-12">
