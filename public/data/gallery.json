@@ -9,7 +9,7 @@
       "photos": [
         { "src": "/images/buses.jpg", "alt": "Buses arriving at the Willow Lane loop on the first morning", "caption": "6:52 AM — the first buses roll into the Willow Lane loop" },
         { "src": "/images/willowBuilding.jpg", "alt": "Willow Lane Elementary entrance with new banner", "caption": "New kindergartners and their families at the Willow Lane front doors" },
-        { "src": "/images/elementaryClassroom.jpg", "alt": "Elementary students writing at a shared table", "caption": "Mrs. Novak's 2nd graders open their new journals" },
+        { "src": "/images/elementary-classroom.jpg", "alt": "Elementary students writing at a shared table", "caption": "Mrs. Novak's 2nd graders open their new journals" },
         { "src": "/images/kindergarten.jpg", "alt": "Kindergarten classroom ready for students", "caption": "Room 104, ready for its 23rd first day" },
         { "src": "/images/playground.jpg", "alt": "Students on the playground at recess", "caption": "First recess of the year at Fox Meadow" },
         { "src": "/images/hsBuilding.jpg", "alt": "High school building on the first day", "caption": "Seniors take the front row of the HS circle for the traditional photo" }
@@ -68,10 +68,10 @@
       "cover": "/images/cteWorkshop.jpg",
       "photos": [
         { "src": "/images/cteWorkshop.jpg", "alt": "Welding demonstration at the open house", "caption": "Live welding demos ran all evening in Bay 2" },
-        { "src": "/images/cteConstruction.jpg", "alt": "Instructor guiding a student in construction trades", "caption": "Mr. Kessler walks families through the tiny house build" },
+        { "src": "/images/cte-construction.jpg", "alt": "Instructor guiding a student in construction trades", "caption": "Mr. Kessler walks families through the tiny house build" },
         { "src": "/images/computers.jpg", "alt": "Cybersecurity lab demonstration", "caption": "Cybersecurity club demos the capture-the-flag server" },
         { "src": "/images/science.jpg", "alt": "Health careers lab demonstration", "caption": "Health careers students run vitals stations for visitors" },
-        { "src": "/images/staffHelpingStudent.jpg", "alt": "Teacher helping a student at a computer", "caption": "Business department showcases the dual-enrollment track" },
+        { "src": "/images/staffHelpingStudent.jpeg", "alt": "Teacher helping a student at a computer", "caption": "Business department showcases the dual-enrollment track" },
         { "src": "/images/teacher.jpg", "alt": "Teacher speaking with visiting family", "caption": "Over 300 visitors toured the shops this year — a record" }
       ]
     },
@@ -80,11 +80,11 @@
       "title": "Eagles Give Back Week",
       "date": "2026-11-08T12:00:00.000Z",
       "photographer": "National Honor Society",
-      "cover": "/images/staffHelpingStudent.jpg",
+      "cover": "/images/staffHelpingStudent.jpeg",
       "photos": [
         { "src": "/images/cafeteria.jpg", "alt": "Students packing food boxes in the cafeteria", "caption": "NHS packs 1,200 weekend meal boxes in the HS cafeteria" },
         { "src": "/images/townAerial.jpg", "alt": "Aerial view of community clean-up sites", "caption": "Crews spread across 14 cleanup sites in the borough and townships" },
-        { "src": "/images/elementaryClassroom.jpg", "alt": "Older students reading with elementary students", "caption": "Big Eagles read with little Eagles at Fox Meadow" },
+        { "src": "/images/elementary-classroom.jpg", "alt": "Older students reading with elementary students", "caption": "Big Eagles read with little Eagles at Fox Meadow" },
         { "src": "/images/playground.jpg", "alt": "Volunteers repainting playground equipment", "caption": "Senior volunteers repaint the Willow Lane playground railings" },
         { "src": "/images/busFleet.jpg", "alt": "Buses loaded for food delivery routes", "caption": "Bus drivers volunteer to run the pantry delivery routes" },
         { "src": "/images/classroom.jpg", "alt": "Students writing thank you cards", "caption": "Kindness cards made for local veterans and first responders" }
