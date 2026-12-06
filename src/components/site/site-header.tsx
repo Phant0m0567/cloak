@@ -25,10 +25,10 @@ export const NAV: NavItem[] = [
     label: "Schools",
     href: "#/schools",
     children: [
-      { label: "Willow Lane Elementary (K-5)", href: "#/schools/willow-lane-elementary" },
-      { label: "Fox Meadow Elementary (K-5)", href: "#/schools/fox-meadow-elementary" },
-      { label: "Cedar Grove Middle (6-8)", href: "#/schools/cedar-grove-middle-school" },
-      { label: "Cedar Grove Area High (9-12)", href: "#/schools/cedar-grove-area-high-school" },
+      { label: "Willow Lane Elementary (K-5)", href: "https://wles.aurelium-on.top" },
+      { label: "Fox Meadow Elementary (K-5)", href: "https://fmes.aurelium-on.top" },
+      { label: "Cedar Grove Middle (6-8)", href: "https://cgms.aurelium-on.top" },
+      { label: "Cedar Grove Area High (9-12)", href: "https://cgahs.aurelium-on.top" },
     ],
   },
   {
@@ -191,15 +191,25 @@ export function SiteHeader({
                 </button>
                 {item.children && (
                   <div className="invisible absolute right-0 top-full z-50 min-w-64 rounded-md border border-border bg-white opacity-0 shadow-lg transition-all duration-100 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-                    {item.children.map((c) => (
-                      <button
-                        key={c.label}
-                        onClick={() => navigate(c.href)}
-                        className="block w-full border-b border-border/60 px-4 py-2.5 text-left text-[13px] font-medium text-foreground/85 last:border-none hover:bg-secondary hover:text-primary"
-                      >
-                        {c.label}
-                      </button>
-                    ))}
+                    {item.children.map((c) =>
+                      c.href.startsWith("http") ? (
+                        <a
+                          key={c.label}
+                          href={c.href}
+                          className="block w-full border-b border-border/60 px-4 py-2.5 text-left text-[13px] font-medium text-foreground/85 last:border-none hover:bg-secondary hover:text-primary"
+                        >
+                          {c.label}
+                        </a>
+                      ) : (
+                        <button
+                          key={c.label}
+                          onClick={() => navigate(c.href)}
+                          className="block w-full border-b border-border/60 px-4 py-2.5 text-left text-[13px] font-medium text-foreground/85 last:border-none hover:bg-secondary hover:text-primary"
+                        >
+                          {c.label}
+                        </button>
+                      )
+                    )}
                   </div>
                 )}
               </div>
@@ -307,15 +317,29 @@ function MobileNavItem({
           >
             {item.label} — Overview
           </button>
-          {item.children.map((c) => (
-            <button
-              key={c.label}
-              onClick={() => navigate(c.href)}
-              className="block w-full px-6 py-2 text-left text-[13px] text-foreground/80 hover:text-primary"
-            >
-              {c.label}
-            </button>
-          ))}
+          {item.children.map((c) =>
+            c.href.startsWith("http") ? (
+              <a
+                key={c.label}
+                href={c.href}
+                onClick={() => setMobileOpen(false)}
+                className="block w-full px-6 py-2 text-left text-[13px] text-foreground/80 hover:text-primary"
+              >
+                {c.label}
+              </a>
+            ) : (
+              <button
+                key={c.label}
+                onClick={() => {
+                  setMobileOpen(false);
+                  navigate(c.href);
+                }}
+                className="block w-full px-6 py-2 text-left text-[13px] text-foreground/80 hover:text-primary"
+              >
+                {c.label}
+              </button>
+            )
+          )}
         </div>
       )}
     </div>
