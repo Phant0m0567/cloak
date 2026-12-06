@@ -295,8 +295,11 @@ export default function SchoolDetailView({
                     )}
                   </div>
                 </div>
-                <div className="sm:col-span-2">
+                <div className="sm:col-span-2 flex flex-wrap gap-3">
                   <Button onClick={() => navigate("#/contact")}>Contact This School</Button>
+                  <Button asChild variant="outline">
+                    <a href={school.site}>Visit School Website</a>
+                  </Button>
                 </div>
               </CardContent>
             </Card>

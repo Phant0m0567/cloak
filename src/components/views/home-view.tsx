@@ -219,10 +219,14 @@ export function HomeView({ navigate }: { navigate: (to: string) => void }) {
           />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {SCHOOLS.map((s) => (
-              <Card
+              <a
                 key={s.slug}
-                className="group cursor-pointer overflow-hidden pt-0 transition hover:shadow-lg"
-                onClick={() => navigate(`#/schools/${s.slug}`)}
+                href={s.site}
+                className="group block h-full"
+                aria-label={`Visit the ${s.name} website`}
+              >
+              <Card
+                className="group h-full overflow-hidden pt-0 transition hover:shadow-lg"
               >
                 <div className="relative h-40 overflow-hidden">
                   <img
@@ -244,6 +248,7 @@ export function HomeView({ navigate }: { navigate: (to: string) => void }) {
                   </p>
                 </CardContent>
               </Card>
+              </a>
             ))}
           </div>
         </section>

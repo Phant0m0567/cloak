@@ -99,9 +99,9 @@ export function SiteFooter({ navigate }: { navigate: (to: string) => void }) {
           <ul className="mt-4 space-y-3 text-[13px]">
             {SCHOOLS.map((s) => (
               <li key={s.slug}>
-                <button onClick={() => navigate(`#/schools/${s.slug}`)} className="text-left hover:text-gold hover:underline">
+                <a href={s.site} className="text-left hover:text-gold hover:underline">
                   {s.name}
-                </button>
+                </a>
                 <span className="block text-[11px] text-primary-foreground/60">
                   {s.grades} · {s.enrollment.toLocaleString()} students
                 </span>

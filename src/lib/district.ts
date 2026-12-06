@@ -68,6 +68,7 @@ export type School = {
   slug: string;
   name: string;
   shortName: string;
+  site: string;
   grades: string;
   level: "Elementary" | "Middle" | "High";
   principal: string;
@@ -92,6 +93,7 @@ export type School = {
 export const SCHOOLS: School[] = [
   {
     slug: "willow-lane-elementary",
+    site: "https://wles.aurelium-on.top",
     name: "Willow Lane Elementary School",
     shortName: "Willow Lane",
     grades: "K-5",
@@ -139,6 +141,7 @@ export const SCHOOLS: School[] = [
   },
   {
     slug: "fox-meadow-elementary",
+    site: "https://fmes.aurelium-on.top",
     name: "Fox Meadow Elementary School",
     shortName: "Fox Meadow",
     grades: "K-5",
@@ -186,6 +189,7 @@ export const SCHOOLS: School[] = [
   },
   {
     slug: "cedar-grove-middle-school",
+    site: "https://cgms.aurelium-on.top",
     name: "Cedar Grove Middle School",
     shortName: "CGMS",
     grades: "6-8",
@@ -234,6 +238,7 @@ export const SCHOOLS: School[] = [
   },
   {
     slug: "cedar-grove-area-high-school",
+    site: "https://cgahs.aurelium-on.top",
     name: "Cedar Grove Area High School",
     shortName: "CGAHS",
     grades: "9-12",

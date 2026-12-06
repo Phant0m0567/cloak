@@ -130,8 +130,10 @@ export default function SchoolsView({ navigate }: { navigate: (to: string) => vo
                     </div>
 
                     <div className="mt-5 flex flex-wrap gap-3">
-                      <Button onClick={() => navigate(`#/schools/${s.slug}`)}>
-                        Visit School Page <ArrowRight className="ml-1 h-4 w-4" />
+                      <Button asChild>
+                        <a href={s.site}>
+                          Visit School Website <ArrowRight className="ml-1 h-4 w-4" />
+                        </a>
                       </Button>
                       <Button
                         variant="outline"
@@ -235,12 +237,12 @@ export default function SchoolsView({ navigate }: { navigate: (to: string) => vo
                 {SCHOOLS.map((s) => (
                   <TableRow key={s.slug}>
                     <TableCell className="px-4 py-3">
-                      <button
-                        onClick={() => navigate(`#/schools/${s.slug}`)}
+                      <a
+                        href={s.site}
                         className="text-left font-semibold text-primary underline-offset-2 hover:underline"
                       >
                         {s.name}
-                      </button>
+                      </a>
                     </TableCell>
                     <TableCell className="px-4 py-3 font-medium">{s.grades}</TableCell>
                     <TableCell className="px-4 py-3 font-medium">{s.enrollment.toLocaleString("en-US")}</TableCell>
