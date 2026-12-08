@@ -15,6 +15,7 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aurelium-on.top"),
   title: "Cedar Grove Area School District | Home of the Eagles",
   description:
     "The official website of the Cedar Grove Area School District (PA) — serving the Borough of Cedar Grove and Chestnut, Fox, and Willow Townships with two elementary schools, a middle school, and a high school.",
@@ -26,6 +27,30 @@ export const metadata: Metadata = {
     "Eagles",
     "Pennsylvania",
   ],
+  openGraph: {
+    type: "website",
+    url: "https://aurelium-on.top",
+    siteName: "Cedar Grove Area School District",
+    title: "Cedar Grove Area School District | Home of the Eagles",
+    description:
+      "The official website of the Cedar Grove Area School District (PA) — serving the Borough of Cedar Grove and Chestnut, Fox, and Willow Townships with two elementary schools, a middle school, and a high school.",
+    locale: "en_US",
+    images: [
+      {
+        url: "/images/campusAerial.jpg",
+        width: 1900,
+        height: 1166,
+        alt: "Aerial view of the Cedar Grove Area School District campus",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cedar Grove Area School District | Home of the Eagles",
+    description:
+      "The official website of the Cedar Grove Area School District (PA) — serving the Borough of Cedar Grove and Chestnut, Fox, and Willow Townships.",
+    images: ["/images/campusAerial.jpg"],
+  },
 };
 
 export default function RootLayout({
