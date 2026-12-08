@@ -1,0 +1,39 @@
+{
+ "announcements": [
+  {
+   "id": "cmx477zmm0000qbp236qoq68e",
+   "text": "Winter Recess: December 23, 2026 - January 1, 2027. Classes resume Monday, January 4, 2027.",
+   "href": null,
+   "active": true,
+   "createdAt": "2026-12-01T04:30:21.982Z"
+  },
+  {
+   "id": "cmx477zmm0001qbp2h7dhx09a",
+   "text": "Kindergarten Registration for the 2027-28 school year opens February 2, 2027.",
+   "href": "#/enrollment",
+   "active": true,
+   "createdAt": "2026-12-01T04:30:21.982Z"
+  },
+  {
+   "id": "cmx477zmm0002qbp2eoppjyg4",
+   "text": "The Eagles Football team captured the District 4-AAAA title on Nov. 13. State playoff information will be posted as it becomes available.",
+   "href": "#/athletics",
+   "active": true,
+   "createdAt": "2026-12-01T04:30:21.982Z"
+  },
+  {
+   "id": "cmx477zmm0003qbp2pcps2nbp",
+   "text": "CGAHS Commencement for the Class of 2027 is scheduled for Friday, May 21, 2027 at Eagle Stadium.",
+   "href": null,
+   "active": true,
+   "createdAt": "2026-12-01T04:30:21.982Z"
+  },
+  {
+   "id": "cmx477zmm0004qbp2yjv3wvxf",
+   "text": "The next School Board Work Session is Tuesday, December 15, 2026 at 7:00 PM in the Administration Board Room.",
+   "href": "#/board",
+   "active": true,
+   "createdAt": "2026-12-01T04:30:21.982Z"
+  }
+ ]
+}
